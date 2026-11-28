@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TalentRoute Decision Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a support team lead's planning desk, graphics-desk precision
+   IDEA a lab poster: the day-28 worklist and its outcome, re-planned live as the budget moves
+   PICTURE the decision frontier (helped per 1,000 vs staff minutes) with the chosen budget marked, beside the live result
+   COLOUR oxford-blue band, white panels, magenta for TalentRoute's result, slate for the rule baseline
+   TYPE Red Hat Display for titles and figures, Red Hat Text for everything else
+   LAYOUT laptop: controls + result left, frontier right, then policies, courses, worklist, layers; phone: stacked, slim sticky result */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#070f26);--panel:light-dark(#ffffff,#0f1b3d);--ink:light-dark(#0b1433,#e8ecf7);--muted:light-dark(#4a5677,#a8b3d1);--line:light-dark(#dde2ee,#243156);--navy:#0b1f4b;--mag:light-dark(#d10f57,#ff4f8b);--rule:light-dark(#5b6b8c,#9fb0d6);--grey:light-dark(#b7bfd2,#4b5a82);--soft:light-dark(#f7f8fc,#132149)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--navy);color:#fff}
+.top h1{font-size:clamp(30px,4vw,46px);margin:0 0 10px;text-wrap:balance;max-width:24ch}
+.top p{margin:0;max-width:70ch;color:#cdd6f0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3a4f86;background:transparent;color:#fff;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
+.tabs button:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:stretch}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.panel h2{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.ctl{margin-bottom:16px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:15px}
+.ctl label span{font-weight:500;color:var(--muted);white-space:nowrap}
+input[type=range]{width:100%;accent-color:var(--mag);height:32px}
+select{font:16px "Red Hat Text",sans-serif;width:100%;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.presets button{font:500 14px "Red Hat Text",sans-serif;min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.result{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.big{font-size:clamp(34px,4.4vw,52px);font-weight:800;color:var(--mag)}
+.big.s{font-size:clamp(26px,3vw,34px);color:var(--ink)}
+.cap{font-size:14px;color:var(--muted)}
+.delta{font-size:14px;font-weight:700;white-space:nowrap}
+.fig{position:relative;min-height:360px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Red Hat Text",sans-serif;fill:var(--muted);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--muted);margin-top:8px}
+.key i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;font-size:15px}
+.bar{height:14px;border-radius:4px;background:var(--grey)}
+.track{background:var(--soft);border-radius:4px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-size:14px}
+.mods{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.5em;gap:4px 10px;align-items:center;font-size:14px}
+.mods .tri{display:grid;gap:2px}
+.mods .tri div{height:7px;border-radius:3px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;}
+th.n{text-align:right}
+th{font-weight:700;color:var(--muted);border-bottom:1px solid var(--line);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.call{background:var(--mag);color:#fff}.alert{background:var(--soft);border:1px solid var(--line)}
+.ok{color:light-dark(#0a7a32,#5fd38d)}.bad{color:var(--mag)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;counter-reset:s}
+.step{border-left:3px solid var(--navy);padding:4px 0 4px 12px;font-size:15px}
+:root[data-theme=dark] .step{border-color:#6f86c9}
+.step b{display:block}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+@media(max-width:900px){.grid,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row .track{grid-column:1/-1}.sticky{position:sticky;top:0;z-index:2;background:var(--panel);margin:-20px -20px 12px;padding:12px 20px;border-bottom:1px solid var(--line);border-radius:14px 14px 0 0}table{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:width .35s ease}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1 id="headline">TalentRoute: who gets a call on day 28?</h1>
+  <p>A learner-support team lead has a fixed number of staff minutes. TalentRoute ranks learners using day-28 data and splits the minutes between 30-minute tutor calls and 2-minute alerts. Every number here is scored on what actually happened to those OULAD learners. Move the controls and the plan is rebuilt in your browser with the same rules as the Python pipeline.</p>
+  <div class="tabs" role="group" aria-label="Cohort">
+    <button id="t-test" aria-pressed="true">Held-out test · 2014J</button>
+    <button id="t-val" aria-pressed="false">Validation · 2014B</button>
+  </div>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <section class="grid">
+    <div class="panel">
+      <div class="sticky">
+        <div class="cap">Learners helped per 1,000 (assumed effects)</div>
+        <div class="big" id="helped">–</div>
+        <div class="delta" id="vsrule"></div>
+      </div>
+      <div class="ctl"><label for="budget">Staff budget <span id="budgetv"></span></label>
+        <input type="range" id="budget" min="50" max="900" step="25" value="300">
+        <div class="presets"><button data-b="150">Tight · 150</button><button data-b="300">Reference · 300</button><button data-b="600">Generous · 600</button></div></div>
+      <div class="ctl"><label for="ratio">A call is worth this many alerts <span id="ratiov"></span></label>
+        <input type="range" id="ratio" min="2" max="50" step="1" value="10"></div>
+      <div class="ctl"><label for="policy">Who fills the seats?</label>
+        <select id="policy">
+          <option value="classifier">Classifier (TalentRoute, frozen)</option>
+          <option value="course">Classifier, seats shared by course need</option>
+          <option value="rule">Rule baseline: lowest early score first</option>
+          <option value="det">Engagement detector only</option>
+          <option value="chg">Activity-drop detector only</option>
+          <option value="oracle">Oracle: knows the outcomes</option>
+        </select></div>
+      <div class="result">
+        <div><div class="big s" id="cov">–</div><div class="cap">of learners who later Fail/Withdraw get a call or alert</div></div>
+        <div><div class="big s" id="plan">–</div><div class="cap" id="plancap">calls + alerts</div></div>
+        <div><div class="big s" id="prec">–</div><div class="cap">of calls go to learners who really needed one</div></div>
+      </div>
+      <p class="note">Calls 30 min, alerts 2 min, alerts capped at 20% of learners. A call's effect is fixed at 0.10; the slider sets the alert effect as 0.10 ÷ ratio.</p>
+    </div>
+    <div class="panel">
+      <h2 id="ftitle">Decision frontier</h2>
+      <p class="sub">Learners helped per 1,000 as staff capacity changes. The marker is your current budget.</p>
+      <div class="fig"><svg id="frontier" role="img" aria-label="Decision frontier chart"></svg></div>
+      <div class="key"><span><i style="background:var(--mag)"></i>Classifier</span><span><i style="background:var(--rule)"></i>Rule baseline</span><span><i style="border-top:2px dashed var(--ink);height:0"></i>Oracle (ceiling)</span></div>
+    </div>
+  </section>
+
+  <section class="two" style="margin-top:20px">
+    <div class="panel">
+      <h2>Same minutes, different chooser</h2>
+      <p class="sub">Every policy fills the identical plan, so differences come only from who is picked.</p>
+      <div id="policies"></div>
+    </div>
+    <div class="panel">
+      <h2 id="ctitle">Who gets the seats, by course</h2>
+      <p class="sub">Per course: share of learners (grey), of later Fail/Withdraw (slate), and of seats under the chosen policy (magenta).</p>
+      <div class="mods" id="mods"></div>
+    </div>
+  </section>
+
+  <section class="panel" style="margin-top:20px">
+    <h2>Today's worklist</h2>
+    <p class="sub" id="wsub">Highest-priority learners under the chosen policy. IDs replaced by row codes; the outcome column is shown only because this is a historical cohort.</p>
+    <div class="ctl" style="max-width:20em"><label for="modf">Course</label><select id="modf"></select></div>
+    <div class="scroll"><table class="stack"><thead><tr><th>Learner</th><th>Course</th><th>Action</th><th>Risk</th><th>Risk interval</th><th>Why</th><th>What happened</th></tr></thead><tbody id="wl"></tbody></table></div>
+  </section>
+
+  <section class="two" style="margin-top:20px">
+    <div class="panel">
+      <h2 id="stitle">Swiss-cheese layers</h2>
+      <p class="sub">Share of later Fail/Withdraw learners each warning layer catches. Layer A follows the current budget; B–D have fixed flag rules.</p>
+      <div id="layers"></div>
+    </div>
+    <div class="panel">
+      <h2>Challenge sets (reference budget)</h2>
+      <p class="sub">Where average performance hides weak spots: share of each group's adverse learners reached.</p>
+      <div id="chal"></div>
+    </div>
+  </section>
+
+  <section class="panel" style="margin-top:20px">
+    <h2>How this result was produced</h2>
+    <p class="sub">The pipeline behind the page (<code>just install &amp;&amp; just pipeline</code>, about 1–2 minutes after download, 21 tests passing).</p>
+    <div class="steps">
+      <div class="step"><b>1 · Download</b>Seven OULAD CSVs, SHA-256 checked.</div>
+      <div class="step"><b>2 · Prepare</b><span id="aud"></span></div>
+      <div class="step"><b>3 · Fit and choose</b><span id="selt"></span></div>
+      <div class="step"><b>4 · Decide</b>Plan calls vs alerts within the budget, then fill it from the ranking.</div>
+      <div class="step"><b>5 · Score frozen model</b><span id="rec"></span></div>
+    </div>
+    <div class="scroll" style="margin-top:16px"><table><thead><tr><th>Warning layer</th><th class="n">Validation AP</th><th class="n">Test AP</th><th class="n">Test ROC-AUC</th></tr></thead><tbody id="mlt"></tbody></table></div>
+    <p class="note">AP = average precision for ranking learners who later Fail/Withdraw. A random ranking scores the adverse rate (validation 0.484, test 0.408). "Helped" uses assumed effects (OULAD has no intervention data); coverage and precision use real outcomes only.</p>
+  </section>
+</div></main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const OUT = ["Success","Fail","Withdrawn"];
+const CALL_MIN = 30, ALERT_MIN = 2, CAP = 0.20, CALL_EFF = 0.10;
+const state = {cohort:"test", budget:300, ratio:10, policy:"classifier", mod:"all"};
+const data = {}; let S = null;
+const NAMES = {classifier:"Classifier (TalentRoute)", course:"Classifier, course share", rule:"Rule baseline", det:"Engagement detector", chg:"Activity-drop detector", oracle:"Oracle"};
+
+/* ---- decision layer: same rules as decision.py ---- */
+function choosePlan(risk, budget, alertEff){
+  const n = risk.length, minutes = n * budget / 100;
+  const sorted = Float64Array.from(risk).sort().reverse();
+  const cum = new Float64Array(n + 1);
+  for (let i = 0; i < n; i++) cum[i+1] = cum[i] + sorted[i];
+  const cap = Math.floor(CAP * n), maxCalls = Math.min(n, Math.floor(minutes / CALL_MIN));
+  let best = {calls:0, alerts:0, v:-1};
+  for (let c = 0; c <= maxCalls; c++){
+    const a = Math.min(cap, n - c, Math.floor((minutes - c * CALL_MIN) / ALERT_MIN));
+    const v = CALL_EFF * cum[c] + alertEff * (cum[c+a] - cum[c]);
+    if (v > best.v + 1e-12) best = {calls:c, alerts:a, v};
+  }
+  return best;
+}
+function order(priority){ const idx = [...priority.keys()]; idx.sort((a,b) => priority[b] - priority[a] || a - b); return idx; }
+function fill(priority, plan){
+  const o = order(priority), act = new Int8Array(priority.length);
+  for (let k = 0; k < plan.calls + plan.alerts && k < o.length; k++) act[o[k]] = k < plan.calls ? 2 : 1;
+  return act;
+}
+function split(total, w){
+  const sum = w.reduce((a,b)=>a+b,0), ex = w.map(x => total * x / sum), s = ex.map(Math.floor);
+  const left = total - s.reduce((a,b)=>a+b,0);
+  ex.map((x,i)=>[x - s[i], i]).sort((a,b)=>b[0]-a[0] || a[1]-b[1]).slice(0,left).forEach(([,i]) => s[i]++);
+  return s;
+}
+function fillByCourse(d, plan){
+  const act = new Int8Array(d.r.length), K = d.modules.length;
+  const need = Array.from({length:K}, (_,k) => d.r.reduce((s,r,i)=> d.m[i]===k ? s + r : s, 0));
+  const calls = split(plan.calls, need), alerts = split(plan.alerts, need);
+  for (let k = 0; k < K; k++){
+    const members = d.r.map((_,i)=>i).filter(i => d.m[i] === k);
+    const sub = fill(members.map(i => d.r[i]), {calls:calls[k], alerts:alerts[k]});
+    members.forEach((i,j) => act[i] = sub[j]);
+  }
+  return act;
+}
+function priorityOf(d, p){
+  if (p === "rule") return d.rule; if (p === "det") return d.det; if (p === "chg") return d.chg;
+  if (p === "oracle") return d.r.map((r,i) => (d.o[i] > 0 ? 1 : 0) + 0.001 * r);
+  return d.r;
+}
+function actionsFor(d, p, plan){ return p === "course" ? fillByCourse(d, plan) : fill(priorityOf(d, p), plan); }
+function score(d, act, alertEff){
+  let adv = 0, reached = 0, calls = 0, callsAdv = 0, alerts = 0, alertsAdv = 0;
+  for (let i = 0; i < act.length; i++){
+    const bad = d.o[i] > 0; adv += bad;
+    if (act[i] === 2){ calls++; callsAdv += bad; } else if (act[i] === 1){ alerts++; alertsAdv += bad; }
+    if (act[i] && bad) reached++;
+  }
+  return {helped: 1000 * (CALL_EFF * callsAdv + alertEff * alertsAdv) / act.length, cov: reached / adv, calls, alerts, prec: calls ? callsAdv / calls : NaN};
+}
+const pct = x => isNaN(x) ? "–" : (100 * x).toFixed(1) + "%";
+
+/* ---- drawing ---- */
+const fsvg = $("frontier");
+function drawFrontier(){
+  const d = data[state.cohort]; if (!d) return;
+  const W = fsvg.clientWidth, H = fsvg.clientHeight, L = 46, R = 70, T = 14, B = 40;
+  const ae = CALL_EFF / state.ratio, budgets = [];
+  for (let b = 50; b <= 900; b += 50) budgets.push(b);
+  const series = ["oracle","classifier","rule"].map(p => ({p, pts: budgets.map(b => { const pl = choosePlan(d.r, b, ae); return [b, score(d, actionsFor(d, p, pl), ae).helped]; })}));
+  const ymax = Math.ceil(Math.max(...series[0].pts.map(q => q[1])) / 5) * 5 || 5;
+  const x = b => L + (b - 50) / 850 * (W - L - R), y = v => H - B - v / ymax * (H - T - B);
+  const col = {oracle:"var(--ink)", classifier:"var(--mag)", rule:"var(--rule)"};
+  let s = "";
+  for (let v = 0; v <= ymax; v += ymax / 5) s += `<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(0)}</text>`;
+  const ticks = W < 520 ? [100,300,600,900] : [100,200,300,400,500,600,700,800,900];
+  ticks.forEach(b => s += `<text x="${x(b)}" y="${H-B+20}" text-anchor="middle">${b}</text>`);
+  s += `<text x="${(L+W-R)/2}" y="${H-4}" text-anchor="middle">staff minutes per 100 learners</text>`;
+  s += `<line x1="${x(state.budget)}" x2="${x(state.budget)}" y1="${T}" y2="${H-B}" stroke="var(--grey)" stroke-width="2"/>`;
+  series.forEach(({p, pts}) => {
+    s += `<polyline fill="none" stroke="${col[p]}" stroke-width="${p==='classifier'?3:2}" ${p==='oracle'?'stroke-dasharray="6 5"':''} points="${pts.map(q => x(q[0])+','+y(q[1])).join(' ')}"/>`;
+    const last = pts[pts.length-1]; s += `<text x="${x(last[0])+8}" y="${y(last[1])+4}">${last[1].toFixed(1)}</text>`;
+  });
+  const cur = choosePlan(d.r, state.budget, ae);
+  ["classifier","rule"].forEach(p => { const v = score(d, actionsFor(d, p, cur), ae).helped; s += `<circle cx="${x(state.budget)}" cy="${y(v)}" r="6" fill="${col[p]}" stroke="var(--panel)" stroke-width="2"/>`; });
+  fsvg.innerHTML = s;
+}
+const fro = new ResizeObserver(drawFrontier); fro.observe(fsvg);
+
+function reasons(d, i){
+  const r = [];
+  if (d.ina[i] >= 14) r.push(`inactive ${d.ina[i]} days`);
+  if (d.miss[i] > 0) r.push("missed a due assessment");
+  if (d.sc[i] === null) r.push("no early score yet"); else if (d.sc[i] < 40) r.push(`early score ${d.sc[i]}`);
+  if (d.df[i]) r.push("unusually low engagement");
+  if (d.cf[i]) r.push("sharp activity drop");
+  if (d.prev[i] > 0) r.push(`${d.prev[i]} previous attempt(s)`);
+  return r.length ? r.join("; ") : "model risk only";
+}
+
+function render(){
+  const d = data[state.cohort]; if (!d) return;
+  const ae = CALL_EFF / state.ratio, plan = choosePlan(d.r, state.budget, ae);
+  const all = {}; Object.keys(NAMES).forEach(p => { const a = actionsFor(d, p, plan); all[p] = {a, m: score(d, a, ae)}; });
+  const cur = all[state.policy], rule = all.rule.m, label = state.cohort === "test" ? "2014J" : "2014B";
+  $("budgetv").textContent = `${state.budget} min / 100 learners`;
+  $("ratiov").textContent = `${state.ratio} : 1`;
+  $("helped").textContent = cur.m.helped.toFixed(2);
+  const dl = cur.m.helped - rule.helped;
+  $("vsrule").innerHTML = state.policy === "rule" ? "this is the baseline" : `<span class="${dl >= 0 ? 'ok' : 'bad'}">${dl >= 0 ? "+" : ""}${dl.toFixed(2)}</span> vs rule baseline · ${esc(NAMES[state.policy])}`;
+  $("cov").textContent = pct(cur.m.cov);
+  $("plan").textContent = `${plan.calls.toLocaleString()} + ${plan.alerts.toLocaleString()}`;
+  $("plancap").textContent = `calls + alerts for ${d.r.length.toLocaleString()} learners`;
+  $("prec").textContent = pct(cur.m.prec);
+  $("ftitle").textContent = `Decision frontier · ${label}`;
+  $("ctitle").textContent = `Who gets the seats, by course · ${label}`;
+  $("stitle").textContent = `Swiss-cheese layers · ${label}`;
+
+  const hmax = Math.max(...Object.values(all).map(v => v.m.helped));
+  $("policies").innerHTML = Object.keys(NAMES).map(p => {
+    const v = all[p].m, colr = p === state.policy ? "var(--mag)" : p === "rule" ? "var(--rule)" : "var(--grey)";
+    return `<div class="row"><div>${esc(NAMES[p])}</div><div class="track"><div class="bar" style="width:${100*v.helped/hmax}%;background:${colr}"></div></div><div class="num">${v.helped.toFixed(2)} · ${pct(v.cov)}</div></div>`;
+  }).join("") + `<p class="note">Helped per 1,000 · share of adverse learners reached.</p>`;
+
+  const K = d.modules.length, n = d.r.length;
+  const nAdv = d.o.filter(o => o > 0).length, seats = cur.a.reduce((s,a) => s + (a > 0), 0);
+  const rows = d.modules.map((mod, k) => {
+    let c = 0, adv = 0, st = 0, advR = 0;
+    for (let i = 0; i < n; i++) if (d.m[i] === k){ c++; const b = d.o[i] > 0; adv += b; if (cur.a[i]) { st++; advR += b; } }
+    return {mod, c: c/n, adv: adv/nAdv, st: st/seats, reach: adv ? advR/adv : NaN};
+  });
+  const mx = Math.max(...rows.flatMap(r => [r.c, r.adv, r.st]));
+  $("mods").innerHTML = rows.map(r => `<b>${esc(r.mod)}</b><div class="tri"><div style="width:${100*r.c/mx}%;background:var(--grey)"></div><div style="width:${100*r.adv/mx}%;background:var(--rule)"></div><div style="width:${100*r.st/mx}%;background:var(--mag)"></div></div><div class="num">${pct(r.reach)}</div>`).join("") + `<div></div><div class="note" style="margin:0">Right column: share of the course's adverse learners reached.</div><div></div>`;
+
+  const opts = ['<option value="all">All courses</option>'].concat(d.modules.map(m => `<option value="${esc(m)}"${state.mod===m?' selected':''}>${esc(m)}</option>`));
+  $("modf").innerHTML = opts.join("");
+  const o = order(state.policy === "course" ? d.r : priorityOf(d, state.policy)).filter(i => cur.a[i] > 0 && (state.mod === "all" || d.modules[d.m[i]] === state.mod)).slice(0, 15);
+  $("wl").innerHTML = o.length ? o.map(i => `<tr><td>L${String(i).padStart(5,"0")}</td><td>${esc(d.modules[d.m[i]])}</td><td><span class="pill ${cur.a[i]===2?'call':'alert'}">${cur.a[i]===2?'call':'alert'}</span></td><td class="n">${d.r[i].toFixed(2)}</td><td class="n">${d.rl[i].toFixed(2)}–${d.rh[i].toFixed(2)}</td><td>${esc(reasons(d,i))}</td><td class="${d.o[i]?'bad':'ok'}">${OUT[d.o[i]]}</td></tr>`).join("") : `<tr><td colspan="7">No learner in this course receives a call or alert under this policy.</td></tr>`;
+
+  const layer = all.classifier.a;
+  const flags = [["A  Classifier (support plan)", i => layer[i] > 0], ["B  Engagement detector", i => d.df[i]], ["C  Activity-drop detector", i => d.cf[i]], ["D  Assessment rule", i => d.af[i]]];
+  let any = 0; const caught = flags.map(() => 0);
+  for (let i = 0; i < n; i++) if (d.o[i] > 0){ let hit = false; flags.forEach(([,f],j) => { if (f(i)){ caught[j]++; hit = true; } }); any += hit; }
+  $("layers").innerHTML = flags.map(([nm], j) => `<div class="row"><div>${nm}</div><div class="track"><div class="bar" style="width:${100*caught[j]/nAdv}%;background:${j===0?'var(--mag)':'var(--rule)'}"></div></div><div class="num">${pct(caught[j]/nAdv)}</div></div>`).join("")
+    + `<div class="row"><div><b>Any layer</b> (needs extra staff)</div><div class="track"><div class="bar" style="width:${100*any/nAdv}%;background:var(--ink)"></div></div><div class="num">${pct(any/nAdv)}</div></div><p class="note"><b>${pct(1 - any/nAdv)}</b> of adverse learners (${(nAdv - any).toLocaleString()}) escape every layer: on day 28 they look like learners who succeed.</p>`;
+
+  const ch = S[state.cohort].challenge.filter(r => r.interpretable);
+  $("chal").innerHTML = ch.map(r => `<div class="row"><div>${esc(r.group.replace(/_/g," "))} <span class="cap">n=${r.n.toLocaleString()}</span></div><div class="track" style="position:relative;height:14px"><div class="bar" style="position:absolute;height:6px;top:0;width:${100*r.classifier_coverage}%;background:var(--mag)"></div><div class="bar" style="position:absolute;height:6px;top:8px;width:${100*r.rule_baseline_coverage}%;background:var(--rule)"></div></div><div class="num">${pct(r.classifier_coverage)} / ${pct(r.rule_baseline_coverage)}</div></div>`).join("") + `<p class="note">Classifier (magenta) / rule baseline (slate). The rule wins on learners with no score yet, the almost inactive and late registrations.</p>`;
+
+  $("headline").textContent = state.policy === "rule" ? `The rule baseline reaches ${pct(cur.m.cov)} of learners who later struggle (${label})` : `${NAMES[state.policy]} reaches ${pct(cur.m.cov)} of learners who later struggle, versus ${pct(rule.cov)} for the rule (${label})`;
+  drawFrontier();
+}
+
+function staticTables(){
+  const a = S.audit, v = S.validation.ml, t = S.test.ml;
+  $("aud").textContent = `${a.eligible_enrolments.toLocaleString()} of ${a.raw_enrolments.toLocaleString()} enrolments still enrolled on day 28; clicks to day 28, scores to day 21.`;
+  const sel = S.selection.classifier.map(r => `${r.model} ${r.adverse_ap.toFixed(3)}`).join(", ");
+  $("selt").textContent = `Fit on 2013B+2013J; chosen on 2014B by pre-declared rules. Classifier AP: ${sel}. Logistic wins.`;
+  $("rec").textContent = `${S.record.rows_scored.toLocaleString()} learners of 2014J scored by the frozen models; fingerprint ${S.record.frozen_models_sha256.slice(0,10)}….`;
+  const nm = {classifier:"A  Classifier (logistic)", rule_baseline:"Rule baseline", engagement_detector:"B  Engagement detector (z-score)", change_detector:"C  Activity-drop detector"};
+  $("mlt").innerHTML = t.map((r,i) => `<tr><td>${esc(nm[r.layer] || r.layer)}</td><td class="n">${v[i].adverse_ap.toFixed(3)}</td><td class="n">${r.adverse_ap.toFixed(3)}</td><td class="n">${r.adverse_roc_auc.toFixed(3)}</td></tr>`).join("");
+}
+
+function setCohort(c){ state.cohort = c; $("t-test").setAttribute("aria-pressed", c === "test"); $("t-val").setAttribute("aria-pressed", c === "validation"); state.mod = "all"; render(); }
+$("t-test").addEventListener("click", () => setCohort("test"));
+$("t-val").addEventListener("click", () => setCohort("validation"));
+$("budget").addEventListener("input", e => { state.budget = +e.target.value; render(); });
+$("ratio").addEventListener("input", e => { state.ratio = +e.target.value; render(); });
+$("policy").addEventListener("change", e => { state.policy = e.target.value; render(); });
+$("modf").addEventListener("change", e => { state.mod = e.target.value; render(); });
+document.querySelectorAll(".presets button").forEach(b => b.addEventListener("click", () => { state.budget = +b.dataset.b; $("budget").value = state.budget; render(); }));
+
+Promise.all(["test.json","validation.json","summary.json"].map(f => fetch(f).then(r => r.json())))
+  .then(([t, v, s]) => { data.test = t; data.validation = v; S = s; staticTables(); render(); })
+  .catch(err => { console.error(err); $("headline").textContent = "Could not load the cohort data files."; });
+}
+</script>
+</body>
+</html>

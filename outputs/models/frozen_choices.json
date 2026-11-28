@@ -1,0 +1,11 @@
+{
+  "classifier": "logistic",
+  "detector": "zscore_rule",
+  "reconciliation_quota": 0.05,
+  "uncertainty_models": 20,
+  "fitted_on": "train split only (2013B, 2013J)",
+  "chosen_on": "validation split only (2014B), using the pre-declared rules in settings.toml",
+  "test_split_used": false,
+  "frozen_models_sha256": "cc317d7a8a218c986c45f3453afda2235ef6920875aba71d46c82f5e4a320891",
+  "settings_sha256": "fdb924a3700dc2d0bab85db29c111043240554e09532371eea75a3b08391e6dc"
+}

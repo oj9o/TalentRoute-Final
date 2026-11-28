@@ -1,0 +1,8 @@
+course,training_rows,validation_rows,validation_adverse_rate,model_used,ap_global_logistic,ap_global_boosting_small,ap_global_boosting_medium,ap_specialist_or_fallback
+BBB,3259,1280,0.432,specialist,0.7219,0.7235,0.7181,0.7167
+CCC,0,1498,0.5574,fallback: no training rows (unseen course),0.859,0.818,0.8064,0.859
+DDD,2272,1028,0.535,specialist,0.77,0.7648,0.7585,0.7714
+EEE,588,605,0.4099,specialist,0.7101,0.7037,0.7022,0.7133
+FFF,3070,1301,0.4973,specialist,0.7291,0.7224,0.7222,0.7348
+GGG,885,796,0.3995,specialist,0.5941,0.5649,0.5393,0.5609
+all courses,10412,6508,0.4842,"specialists where eligible, global logistic elsewhere",0.7619,0.7494,0.7396,0.7581

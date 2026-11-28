@@ -1,0 +1,9 @@
+code_module,code_presentation,registration_day,studied_credits,num_of_prev_attempts,pre_course_clicks_log,early_clicks_log,recent_clicks_log,active_days,days_since_active,activity_types_used,activity_drop,assessments_due,assessments_missed,score_mean,score_min,late_share,gender,age_band,disability,imd_band,region,highest_education,returning_learner,split,outcome,adverse
+EEE,2013J,-30.0,30,0,0.0,5.755742213586912,4.343805421853684,13.0,0.0,8.0,1.4119367917332282,0.0,0.0,,,,M,0-35,N,50-60%,Scotland,Lower Than A Level,0,train,Success,0
+FFF,2014B,-78.0,120,1,6.309918278226516,6.695798917058491,6.859614903654202,28.0,0.0,12.0,-0.1638159865957105,0.0,0.0,78.0,78.0,0.0,M,55<=,N,80-90%,Scotland,HE Qualification,0,validation,Fail,1
+CCC,2014B,-65.0,60,0,4.574710978503383,5.375278407684165,4.61512051684126,14.0,8.0,7.0,0.7601578908429056,1.0,0.0,50.0,50.0,1.0,M,35-55,N,80-90%,South East Region,A Level or Equivalent,0,validation,Fail,1
+DDD,2013J,-25.0,120,0,3.784189633918261,2.302585092994046,2.70805020110221,9.0,2.0,6.0,-0.4054651081081641,0.0,0.0,,,,M,0-35,N,90-100%,East Anglian Region,A Level or Equivalent,0,train,Success,0
+FFF,2013J,-99.0,150,0,5.6240175061873385,3.1780538303479458,3.4011973816621555,4.0,2.0,9.0,-0.2231435513142097,1.0,0.0,87.0,83.0,0.0,M,0-35,N,90-100%,East Anglian Region,A Level or Equivalent,0,train,Success,0
+DDD,2013J,-86.0,60,0,4.174387269895637,4.875197323201151,4.762173934797756,17.0,0.0,9.0,0.1130233884033948,0.0,0.0,,,,F,0-35,N,70-80%,South Region,A Level or Equivalent,0,train,Success,0
+BBB,2013J,-46.0,120,1,1.9459101490553132,2.6390573296152584,2.772588722239781,4.0,0.0,5.0,-0.1335313926245227,1.0,0.0,53.0,53.0,0.0,F,0-35,N,10-20,West Midlands Region,A Level or Equivalent,0,train,Success,0
+FFF,2013B,-117.0,100,1,5.564520407322694,4.189654742026425,5.877735781779639,17.0,1.0,11.0,-1.6880810397532136,1.0,0.0,74.0,74.0,0.0,F,35-55,N,60-70%,South East Region,A Level or Equivalent,0,train,Success,0

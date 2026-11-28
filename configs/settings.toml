@@ -1,0 +1,96 @@
+# =============================================================================
+# TalentRoute settings  (single source of every number the system uses)
+# -----------------------------------------------------------------------------
+# * Lines marked ASSUMPTION are business assumptions that OULAD cannot measure.
+#   They are varied in the sensitivity analysis.
+# * Lines marked PRE-DECLARED were written BEFORE any validation result was
+#   seen. Model choice, detector choice and the reconciliation quota are picked
+#   ONLY on 2014B validation with these rules. The 2014J test cohort is scored
+#   once, at the end, and nothing is re-tuned afterwards.
+# =============================================================================
+
+[project]
+seed = 7101                      # one seed for every random step
+
+# -----------------------------------------------------------------------------
+# LAYER 1 - Data source and the decision moment
+# -----------------------------------------------------------------------------
+[data]
+url = "https://archive.ics.uci.edu/static/public/349/open%2Buniversity%2Blearning%2Banalytics%2Bdataset.zip"
+archive_sha256 = "f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4"
+cutoff_day = 28                  # the support team decides on course day 28
+early_window_end = 14            # days 0-14 = "early" engagement, 15-28 = "recent"
+score_delay_days = 7             # ASSUMPTION: a submitted score is known 7 days later
+train_presentations = ["2013B", "2013J"]
+validation_presentation = "2014B"
+test_presentation = "2014J"      # held out; read only by the final_test step
+
+[data.csv_sha256]
+"studentInfo.csv" = "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60"
+"studentRegistration.csv" = "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47"
+"studentAssessment.csv" = "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b"
+"assessments.csv" = "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba"
+"studentVle.csv" = "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0"
+"courses.csv" = "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75"
+"vle.csv" = "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+
+# -----------------------------------------------------------------------------
+# LAYER 3 - Warning layers (classification + outlier detection)
+# -----------------------------------------------------------------------------
+[classifier]
+# PRE-DECLARED candidates and rule: highest validation average precision wins;
+# if a simpler model is within `tie_margin`, the simpler (earlier) one wins.
+candidates = ["logistic", "boosting_small", "boosting_medium"]
+tie_margin = 0.005
+logistic_C = 1.0
+boosting_learning_rate = 0.07
+boosting_max_iter = 150
+boosting_small_leaves = 7
+boosting_medium_leaves = 15
+boosting_l2 = 1.0
+uncertainty_models = 20          # bootstrap refits used for the risk interval
+uncertainty_interval = [0.10, 0.90]
+
+[detector]
+# PRE-DECLARED: both detectors are fitted on training engagement only.
+# The one with the higher validation average precision is kept.
+candidates = ["isolation_forest", "zscore_rule"]
+n_estimators = 200
+max_samples = 512
+flag_share = 0.10                # top 10% most unusual engagement = "detector flag"
+drop_flag_share = 0.10           # top 10% sharpest activity drop = "change flag"
+
+# -----------------------------------------------------------------------------
+# LAYER 4 - Support capacity, actions and their value
+# -----------------------------------------------------------------------------
+[budget]
+staff_minutes_per_100_learners = 300   # ASSUMPTION: team capacity per cycle
+call_minutes = 30                       # ASSUMPTION: one tutor call incl. notes
+alert_minutes = 2                       # ASSUMPTION: one personalised nudge
+max_alert_share = 0.20                  # ASSUMPTION: alerts to at most 20% of learners
+
+[effects]
+# ASSUMPTION: chance that an action turns a learner who would otherwise
+# Fail/Withdraw into a Success. OULAD has no intervention data, so these are
+# scenario values, not estimates. They are varied in the sensitivity analysis.
+call_effect = 0.10
+alert_effect = 0.01
+
+[reconciliation]
+# PRE-DECLARED: share of alert seats reserved for learners that a detector flags
+# but the classifier ranks too low for support. Chosen on validation by highest
+# learners-helped; ties go to the smaller quota (0 = classifier only).
+quota_grid = [0.0, 0.05, 0.10, 0.20]
+
+# -----------------------------------------------------------------------------
+# LAYER 5 - Evaluation settings
+# -----------------------------------------------------------------------------
+[analysis]
+bootstrap_repeats = 500
+min_group_n = 50                 # groups smaller than this are shown but not interpreted
+min_group_adverse = 10           # ...same for fewer adverse outcomes than this
+budget_grid = [50, 100, 150, 200, 300, 450, 600, 900]   # staff minutes per 100 learners
+effect_ratio_grid = [2, 5, 10, 12, 13, 14, 15, 20, 30, 50]          # call_effect / alert_effect
+call_minutes_grid = [15, 30, 45]
+alert_cap_grid = [0.10, 0.20, 0.30]
+stability_seeds = [7101, 11, 22, 33, 44]

@@ -1,0 +1,1866 @@
+learner,code_module,action,risk,risk_interval,reasons
+L01511,CCC,call,0.978,0.97-0.98,early score 0; unusually low engagement
+L01784,CCC,call,0.977,0.97-0.98,early score 0
+L02452,CCC,call,0.969,0.96-0.98,early score 0
+L01307,CCC,call,0.968,0.96-0.98,early score 0
+L01807,CCC,call,0.968,0.96-0.98,early score 0
+L02481,CCC,call,0.966,0.96-0.97,early score 0
+L02728,CCC,call,0.966,0.95-0.98,early score 0
+L01318,CCC,call,0.965,0.96-0.97,early score 0
+L02007,CCC,call,0.964,0.95-0.98,early score 0; sharp activity drop
+L01780,CCC,call,0.962,0.95-0.97,early score 10
+L02421,CCC,call,0.96,0.95-0.97,early score 0
+L04881,FFF,call,0.959,0.95-0.97,inactive 19 days; early score 36; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02490,CCC,call,0.959,0.95-0.97,early score 0
+L02306,CCC,call,0.959,0.95-0.97,early score 0; sharp activity drop
+L02276,CCC,call,0.958,0.95-0.97,early score 0
+L01640,CCC,call,0.958,0.94-0.97,early score 0
+L02070,CCC,call,0.958,0.95-0.97,early score 10
+L01627,CCC,call,0.956,0.94-0.97,early score 0
+L03804,DDD,call,0.956,0.95-0.97,inactive 29 days; no early score yet; unusually low engagement; 3 previous attempt(s)
+L02082,CCC,call,0.955,0.94-0.97,early score 0
+L01603,CCC,call,0.954,0.94-0.97,early score 10
+L01813,CCC,call,0.953,0.94-0.97,early score 0
+L00084,BBB,call,0.953,0.94-0.97,inactive 29 days; unusually low engagement; 5 previous attempt(s)
+L01285,CCC,call,0.953,0.94-0.97,early score 0
+L04496,FFF,call,0.953,0.94-0.97,inactive 20 days; no early score yet; sharp activity drop; 5 previous attempt(s)
+L02398,CCC,call,0.952,0.94-0.97,early score 0
+L02767,CCC,call,0.951,0.94-0.96,early score 0
+L02345,CCC,call,0.951,0.94-0.96,early score 0
+L02312,CCC,call,0.951,0.94-0.96,early score 0
+L01444,CCC,call,0.95,0.94-0.96,early score 0
+L01465,CCC,call,0.95,0.94-0.97,early score 0
+L02154,CCC,call,0.949,0.94-0.96,early score 0
+L01329,CCC,call,0.948,0.93-0.97,early score 0
+L04785,FFF,call,0.947,0.94-0.96,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L01215,BBB,call,0.945,0.93-0.96,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L04784,FFF,call,0.945,0.94-0.96,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L02542,CCC,call,0.945,0.93-0.96,early score 10
+L03736,DDD,call,0.945,0.93-0.95,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L02090,CCC,call,0.944,0.93-0.96,early score 0
+L02281,CCC,call,0.943,0.93-0.95,early score 20
+L01785,CCC,call,0.943,0.93-0.95,early score 20
+L01428,CCC,call,0.942,0.93-0.96,early score 0
+L01504,CCC,call,0.942,0.92-0.96,early score 10
+L01656,CCC,call,0.942,0.93-0.96,early score 0
+L02014,CCC,call,0.942,0.92-0.96,early score 10
+L03504,DDD,call,0.942,0.94-0.95,early score 15
+L00368,BBB,call,0.939,0.93-0.95,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L01279,BBB,call,0.938,0.92-0.96,inactive 23 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 3 previous attempt(s)
+L03754,DDD,call,0.938,0.92-0.95,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L01794,CCC,call,0.937,0.92-0.95,early score 10; sharp activity drop
+L03246,DDD,call,0.937,0.92-0.95,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04869,FFF,call,0.937,0.93-0.95,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04837,FFF,call,0.936,0.92-0.95,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04858,FFF,call,0.936,0.93-0.95,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02544,CCC,call,0.936,0.92-0.95,early score 10
+L02540,CCC,call,0.936,0.92-0.95,early score 10
+L04780,FFF,call,0.936,0.93-0.95,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L01552,CCC,call,0.935,0.92-0.95,early score 10
+L00254,BBB,call,0.935,0.93-0.95,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L00593,BBB,call,0.935,0.92-0.95,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02321,CCC,call,0.934,0.92-0.95,early score 20
+L02351,CCC,call,0.934,0.92-0.95,early score 20
+L02173,CCC,call,0.934,0.91-0.94,inactive 27 days; missed a due assessment; no early score yet; unusually low engagement
+L01822,CCC,call,0.934,0.92-0.95,early score 10
+L02257,CCC,call,0.933,0.92-0.95,early score 20
+L01156,BBB,call,0.933,0.92-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L02167,CCC,call,0.932,0.92-0.95,early score 10
+L00080,BBB,call,0.932,0.92-0.95,early score 15; 3 previous attempt(s)
+L01582,CCC,call,0.932,0.90-0.95,early score 20
+L00442,BBB,call,0.931,0.92-0.95,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02797,DDD,call,0.931,0.92-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05706,FFF,call,0.931,0.92-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01446,CCC,call,0.93,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L03185,DDD,call,0.93,0.92-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01232,BBB,call,0.93,0.91-0.94,inactive 29 days; unusually low engagement
+L01818,CCC,call,0.93,0.91-0.95,early score 10
+L02327,CCC,call,0.929,0.91-0.95,early score 20
+L01841,CCC,call,0.929,0.91-0.94,early score 20
+L04867,FFF,call,0.929,0.92-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01570,CCC,call,0.929,0.91-0.94,early score 20
+L01412,CCC,call,0.929,0.91-0.95,early score 10
+L01413,CCC,call,0.929,0.91-0.94,early score 20
+L04609,FFF,call,0.929,0.92-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L03018,DDD,call,0.929,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 2 previous attempt(s)
+L02250,CCC,call,0.929,0.91-0.94,early score 20
+L02506,CCC,call,0.928,0.91-0.95,early score 20
+L01406,CCC,call,0.928,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04655,FFF,call,0.928,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01946,CCC,call,0.928,0.91-0.95,early score 10
+L01986,CCC,call,0.928,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01265,BBB,call,0.928,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L03222,DDD,call,0.927,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01961,CCC,call,0.927,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01767,CCC,call,0.927,0.90-0.95,early score 10
+L01172,BBB,call,0.927,0.92-0.94,inactive 27 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L00001,BBB,call,0.926,0.92-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L03057,DDD,call,0.926,0.91-0.94,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L01671,CCC,call,0.926,0.91-0.94,early score 10
+L02238,CCC,call,0.926,0.91-0.94,early score 10
+L02628,CCC,call,0.926,0.91-0.94,early score 20
+L01517,CCC,call,0.926,0.91-0.95,early score 10
+L02927,DDD,call,0.926,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00404,BBB,call,0.925,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00314,BBB,call,0.925,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02000,CCC,call,0.925,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01434,CCC,call,0.925,0.91-0.94,early score 10
+L03756,DDD,call,0.924,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04903,FFF,call,0.924,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L03170,DDD,call,0.924,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02318,CCC,call,0.924,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02747,CCC,call,0.924,0.90-0.94,early score 20
+L00630,BBB,call,0.924,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04433,FFF,call,0.924,0.91-0.94,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L05655,FFF,call,0.923,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00473,BBB,call,0.923,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01773,CCC,call,0.923,0.90-0.95,early score 0
+L00292,BBB,call,0.923,0.91-0.94,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L02200,CCC,call,0.923,0.91-0.94,inactive 15 days; early score 30; sharp activity drop
+L00300,BBB,call,0.922,0.91-0.94,inactive 16 days; early score 35; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L01854,CCC,call,0.922,0.90-0.95,early score 10
+L05351,FFF,call,0.922,0.91-0.94,inactive 29 days; no early score yet; unusually low engagement
+L02119,CCC,call,0.921,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02160,CCC,call,0.921,0.90-0.94,early score 20
+L02249,CCC,call,0.921,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04691,FFF,call,0.92,0.91-0.94,inactive 20 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L00315,BBB,call,0.92,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01594,CCC,call,0.92,0.90-0.94,early score 20
+L02719,CCC,call,0.92,0.90-0.94,early score 20
+L00632,BBB,call,0.92,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00511,BBB,call,0.92,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00589,BBB,call,0.92,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04853,FFF,call,0.92,0.91-0.94,inactive 21 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02514,CCC,call,0.919,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01379,CCC,call,0.919,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02144,CCC,call,0.919,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00191,BBB,call,0.919,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01310,CCC,call,0.919,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02646,CCC,call,0.919,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02431,CCC,call,0.919,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01622,CCC,call,0.918,0.90-0.93,early score 20
+L02764,CCC,call,0.918,0.90-0.93,early score 20
+L02064,CCC,call,0.918,0.89-0.94,early score 20
+L02386,CCC,call,0.918,0.90-0.94,early score 0
+L04955,FFF,call,0.918,0.90-0.93,inactive 29 days; no early score yet; unusually low engagement
+L01626,CCC,call,0.918,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01735,CCC,call,0.917,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02284,CCC,call,0.917,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00399,BBB,call,0.917,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02115,CCC,call,0.917,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02188,CCC,call,0.917,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02742,CCC,call,0.917,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L05412,FFF,call,0.917,0.90-0.93,inactive 29 days; no early score yet; unusually low engagement
+L01999,CCC,call,0.916,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02808,DDD,call,0.915,0.90-0.93,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00590,BBB,call,0.915,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02027,CCC,call,0.915,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02165,CCC,call,0.915,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00397,BBB,call,0.915,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00155,BBB,call,0.915,0.91-0.94,missed a due assessment; no early score yet; 4 previous attempt(s)
+L04728,FFF,call,0.915,0.91-0.93,no early score yet; unusually low engagement; 3 previous attempt(s)
+L01827,CCC,call,0.915,0.89-0.93,early score 20
+L02371,CCC,call,0.914,0.90-0.93,early score 10
+L00284,BBB,call,0.914,0.91-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00491,BBB,call,0.914,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01524,CCC,call,0.914,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L05699,FFF,call,0.914,0.90-0.93,inactive 29 days; no early score yet; unusually low engagement
+L01805,CCC,call,0.914,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L03062,DDD,call,0.914,0.90-0.93,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02526,CCC,call,0.913,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01738,CCC,call,0.913,0.90-0.93,early score 20
+L01597,CCC,call,0.913,0.90-0.92,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01772,CCC,call,0.913,0.89-0.93,early score 20
+L05696,FFF,call,0.912,0.91-0.94,no early score yet; 5 previous attempt(s)
+L02849,DDD,call,0.912,0.90-0.92,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01450,CCC,call,0.912,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02499,CCC,call,0.912,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01761,CCC,call,0.911,0.89-0.93,early score 30
+L02072,CCC,call,0.911,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02146,CCC,call,0.91,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01849,CCC,call,0.91,0.89-0.93,early score 10
+L00135,BBB,call,0.91,0.90-0.93,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L04831,FFF,call,0.91,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L05566,FFF,call,0.91,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L05550,FFF,call,0.91,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L01044,BBB,call,0.91,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04555,FFF,call,0.91,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L02190,CCC,call,0.91,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02643,CCC,call,0.91,0.89-0.93,early score 10
+L00110,BBB,call,0.909,0.90-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01580,CCC,call,0.909,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01479,CCC,call,0.909,0.89-0.93,early score 30
+L04960,FFF,call,0.908,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L02136,CCC,call,0.908,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01607,CCC,call,0.908,0.89-0.92,early score 30
+L01910,CCC,call,0.908,0.89-0.93,early score 10
+L00603,BBB,call,0.907,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01298,CCC,call,0.907,0.89-0.93,early score 10
+L00389,BBB,call,0.907,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01496,CCC,call,0.907,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02092,CCC,call,0.907,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00076,BBB,call,0.906,0.90-0.92,inactive 16 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03543,DDD,call,0.906,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L02135,CCC,call,0.906,0.89-0.93,early score 20
+L02049,CCC,call,0.906,0.88-0.93,early score 10
+L05032,FFF,call,0.906,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L01752,CCC,call,0.906,0.87-0.93,early score 30
+L00740,BBB,call,0.906,0.89-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02761,CCC,call,0.905,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01713,CCC,call,0.905,0.88-0.93,early score 10
+L05185,FFF,call,0.905,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L00750,BBB,call,0.905,0.89-0.91,inactive 29 days; unusually low engagement
+L02080,CCC,call,0.905,0.88-0.93,early score 10
+L01850,CCC,call,0.905,0.87-0.93,early score 10
+L04786,FFF,call,0.905,0.89-0.92,inactive 25 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02422,CCC,call,0.905,0.89-0.93,early score 20
+L01774,CCC,call,0.905,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00574,BBB,call,0.904,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02825,DDD,call,0.904,0.89-0.93,inactive 14 days; no early score yet; sharp activity drop; 4 previous attempt(s)
+L00719,BBB,call,0.904,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02486,CCC,call,0.904,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01186,BBB,call,0.904,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02041,CCC,call,0.903,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01682,CCC,call,0.903,0.88-0.93,early score 10
+L04720,FFF,call,0.903,0.89-0.92,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01397,CCC,call,0.903,0.89-0.91,inactive 27 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L05619,FFF,call,0.903,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L02924,DDD,call,0.903,0.89-0.92,inactive 23 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L02124,CCC,call,0.902,0.88-0.92,early score 20
+L01150,BBB,call,0.901,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01947,CCC,call,0.901,0.88-0.92,early score 30
+L04948,FFF,call,0.901,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement
+L04656,FFF,call,0.901,0.89-0.92,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05680,FFF,call,0.901,0.89-0.93,inactive 16 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L02132,CCC,call,0.901,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01238,BBB,call,0.9,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01149,BBB,call,0.9,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04992,FFF,call,0.9,0.89-0.92,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01133,BBB,call,0.9,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00274,BBB,call,0.9,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00311,BBB,call,0.899,0.89-0.91,inactive 20 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00517,BBB,call,0.899,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00380,BBB,call,0.899,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00581,BBB,call,0.899,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00170,BBB,call,0.899,0.89-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04730,FFF,call,0.899,0.88-0.93,inactive 27 days; no early score yet; sharp activity drop; 2 previous attempt(s)
+L01847,CCC,call,0.899,0.88-0.92,early score 20
+L01463,CCC,call,0.899,0.88-0.92,early score 20; sharp activity drop
+L01698,CCC,call,0.898,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L03023,DDD,call,0.898,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L03783,DDD,call,0.898,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L04856,FFF,call,0.898,0.89-0.91,inactive 29 days; no early score yet; unusually low engagement
+L02883,DDD,call,0.898,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L02757,CCC,call,0.898,0.88-0.91,inactive 19 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L03555,DDD,call,0.898,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L00856,BBB,call,0.897,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L03399,DDD,call,0.897,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L00463,BBB,call,0.897,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02248,CCC,call,0.897,0.88-0.90,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L04796,FFF,call,0.897,0.88-0.92,inactive 19 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00974,BBB,call,0.897,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00407,BBB,call,0.897,0.88-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01821,CCC,call,0.896,0.88-0.91,inactive 20 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L00359,BBB,call,0.896,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L03066,DDD,call,0.896,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01908,CCC,call,0.896,0.87-0.92,early score 30
+L03184,DDD,call,0.896,0.88-0.91,inactive 22 days; no early score yet; unusually low engagement; sharp activity drop
+L00834,BBB,call,0.895,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02204,CCC,call,0.895,0.86-0.92,early score 20
+L00612,BBB,call,0.895,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00831,BBB,call,0.895,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00414,BBB,call,0.895,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02990,DDD,call,0.895,0.88-0.91,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L00600,BBB,call,0.895,0.88-0.91,inactive 19 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01370,CCC,call,0.894,0.87-0.91,early score 20
+L00530,BBB,call,0.894,0.88-0.92,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05609,FFF,call,0.894,0.88-0.91,inactive 29 days; no early score yet; unusually low engagement
+L00002,BBB,call,0.894,0.88-0.92,missed a due assessment; no early score yet; 4 previous attempt(s)
+L01251,BBB,call,0.894,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01892,CCC,call,0.893,0.87-0.91,early score 20
+L02189,CCC,call,0.893,0.87-0.91,early score 30
+L01753,CCC,call,0.893,0.86-0.92,early score 30
+L00646,BBB,call,0.892,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02170,CCC,call,0.892,0.87-0.92,early score 20
+L00363,BBB,call,0.892,0.88-0.90,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L00258,BBB,call,0.892,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00000,BBB,call,0.891,0.87-0.90,inactive 25 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02273,CCC,call,0.891,0.87-0.90,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01816,CCC,call,0.891,0.86-0.91,early score 30
+L02201,CCC,call,0.891,0.88-0.90,inactive 23 days; missed a due assessment; no early score yet; unusually low engagement
+L02096,CCC,call,0.891,0.87-0.90,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01782,CCC,call,0.89,0.88-0.90,inactive 20 days; missed a due assessment; no early score yet; unusually low engagement
+L00014,BBB,call,0.89,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L02673,CCC,call,0.89,0.87-0.90,early score 30
+L04425,FFF,call,0.89,0.88-0.91,inactive 19 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L00305,BBB,call,0.89,0.87-0.92,missed a due assessment; no early score yet; unusually low engagement; 3 previous attempt(s)
+L04658,FFF,call,0.89,0.87-0.92,no early score yet; unusually low engagement; 2 previous attempt(s)
+L02098,CCC,call,0.89,0.86-0.92,early score 20
+L04772,FFF,call,0.889,0.88-0.91,inactive 20 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L00578,BBB,call,0.889,0.87-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01392,CCC,call,0.889,0.85-0.91,early score 30
+L00914,BBB,call,0.889,0.88-0.90,inactive 20 days; early score 31; unusually low engagement; sharp activity drop
+L01667,CCC,call,0.889,0.87-0.91,early score 20
+L03728,DDD,call,0.889,0.87-0.90,inactive 18 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03762,DDD,call,0.889,0.87-0.91,inactive 14 days; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L00762,BBB,call,0.888,0.87-0.91,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01353,CCC,call,0.888,0.86-0.91,early score 30
+L01121,BBB,call,0.888,0.88-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01868,CCC,call,0.888,0.85-0.91,early score 20
+L01730,CCC,call,0.888,0.86-0.91,early score 20
+L02436,CCC,call,0.888,0.86-0.91,early score 30
+L02026,CCC,call,0.887,0.84-0.92,early score 30
+L01651,CCC,call,0.886,0.86-0.91,early score 20
+L03109,DDD,call,0.886,0.87-0.90,inactive 23 days; no early score yet; sharp activity drop; 2 previous attempt(s)
+L04725,FFF,call,0.886,0.87-0.90,inactive 18 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00072,BBB,call,0.886,0.87-0.91,missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L01404,CCC,call,0.885,0.87-0.90,inactive 14 days; missed a due assessment; no early score yet; unusually low engagement
+L02192,CCC,call,0.885,0.87-0.89,inactive 19 days; missed a due assessment; no early score yet; unusually low engagement
+L01399,CCC,call,0.884,0.87-0.89,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement
+L02841,DDD,call,0.884,0.87-0.90,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01273,BBB,call,0.884,0.87-0.90,inactive 17 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L01664,CCC,call,0.883,0.86-0.90,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00239,BBB,call,0.883,0.87-0.90,inactive 23 days; missed a due assessment; no early score yet; unusually low engagement
+L01810,CCC,call,0.883,0.87-0.89,inactive 20 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01964,CCC,call,0.882,0.84-0.91,early score 30
+L03618,DDD,call,0.882,0.87-0.90,inactive 29 days; no early score yet; unusually low engagement
+L02905,DDD,call,0.882,0.87-0.89,inactive 27 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01800,CCC,call,0.881,0.85-0.91,early score 30; sharp activity drop
+L01433,CCC,call,0.881,0.85-0.91,early score 20
+L02922,DDD,call,0.88,0.87-0.90,inactive 16 days; no early score yet; sharp activity drop; 3 previous attempt(s)
+L02659,CCC,call,0.88,0.84-0.91,early score 30
+L01885,CCC,call,0.88,0.86-0.90,missed a due assessment; no early score yet; unusually low engagement
+L02194,CCC,call,0.88,0.86-0.89,inactive 21 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L00801,BBB,call,0.879,0.85-0.90,inactive 29 days; unusually low engagement
+L04591,FFF,call,0.879,0.86-0.90,inactive 15 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L04491,FFF,call,0.879,0.86-0.89,inactive 20 days; no early score yet; unusually low engagement; sharp activity drop
+L00704,BBB,call,0.879,0.86-0.89,inactive 29 days; unusually low engagement
+L03576,DDD,call,0.879,0.86-0.89,inactive 25 days; no early score yet; unusually low engagement
+L03699,DDD,call,0.878,0.86-0.90,inactive 14 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L04472,FFF,call,0.878,0.87-0.91,no early score yet; 3 previous attempt(s)
+L02315,CCC,call,0.878,0.87-0.89,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement
+L00771,BBB,call,0.878,0.87-0.89,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01783,CCC,call,0.877,0.84-0.90,early score 30; sharp activity drop
+L02606,CCC,call,0.877,0.85-0.90,early score 30
+L01115,BBB,call,0.877,0.86-0.89,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00844,BBB,call,0.877,0.87-0.88,inactive 26 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L00509,BBB,call,0.877,0.86-0.89,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02300,CCC,call,0.877,0.85-0.91,early score 20
+L01576,CCC,call,0.876,0.82-0.91,early score 30
+L02532,CCC,call,0.876,0.85-0.90,early score 20
+L01381,CCC,call,0.876,0.85-0.90,model risk only
+L04686,FFF,call,0.876,0.86-0.89,inactive 22 days; no early score yet; unusually low engagement; sharp activity drop
+L03517,DDD,call,0.876,0.86-0.89,inactive 29 days; no early score yet; unusually low engagement
+L00348,BBB,call,0.876,0.86-0.89,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02131,CCC,call,0.876,0.85-0.89,inactive 26 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02074,CCC,call,0.876,0.84-0.90,early score 20
+L02184,CCC,call,0.875,0.84-0.90,early score 20
+L02105,CCC,call,0.875,0.86-0.88,inactive 16 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02263,CCC,call,0.875,0.86-0.89,inactive 27 days; missed a due assessment; no early score yet; unusually low engagement
+L01551,CCC,call,0.874,0.85-0.89,early score 20
+L02211,CCC,call,0.874,0.85-0.90,model risk only
+L01652,CCC,call,0.874,0.85-0.89,early score 20
+L01644,CCC,call,0.874,0.86-0.88,inactive 25 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L05234,FFF,call,0.874,0.86-0.89,inactive 29 days; no early score yet; unusually low engagement
+L00615,BBB,call,0.873,0.86-0.88,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01954,CCC,call,0.873,0.83-0.90,early score 30
+L00336,BBB,call,0.873,0.86-0.89,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01256,BBB,call,0.872,0.86-0.91,missed a due assessment; no early score yet; 4 previous attempt(s)
+L04663,FFF,call,0.872,0.86-0.89,inactive 16 days; no early score yet; sharp activity drop; 1 previous attempt(s)
+L05150,FFF,call,0.872,0.85-0.89,inactive 19 days; no early score yet; unusually low engagement
+L03708,DDD,call,0.872,0.86-0.89,inactive 18 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L05226,FFF,call,0.872,0.86-0.89,inactive 22 days; no early score yet; unusually low engagement; sharp activity drop
+L05283,FFF,call,0.872,0.86-0.89,inactive 25 days; no early score yet; unusually low engagement
+L01346,CCC,call,0.871,0.84-0.89,early score 30
+L01076,BBB,call,0.871,0.86-0.89,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L04585,FFF,call,0.871,0.85-0.91,no early score yet; 1 previous attempt(s)
+L04583,FFF,call,0.87,0.85-0.89,no early score yet; unusually low engagement; 1 previous attempt(s)
+L00916,BBB,call,0.87,0.86-0.88,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01872,CCC,call,0.869,0.84-0.89,early score 30
+L04814,FFF,call,0.869,0.86-0.89,inactive 23 days; no early score yet; unusually low engagement; sharp activity drop
+L02225,CCC,call,0.869,0.83-0.90,early score 30
+L02721,CCC,call,0.868,0.84-0.90,early score 20
+L02967,DDD,call,0.868,0.85-0.89,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00290,BBB,call,0.868,0.84-0.89,inactive 29 days; unusually low engagement; 2 previous attempt(s)
+L02989,DDD,call,0.868,0.85-0.90,no early score yet; 3 previous attempt(s)
+L01061,BBB,call,0.868,0.86-0.88,inactive 21 days; missed a due assessment; no early score yet; unusually low engagement
+L01368,CCC,call,0.868,0.84-0.89,early score 30
+L04902,FFF,call,0.868,0.85-0.89,no early score yet; unusually low engagement; 1 previous attempt(s)
+L04602,FFF,call,0.868,0.85-0.89,no early score yet; 2 previous attempt(s)
+L03769,DDD,call,0.868,0.85-0.89,inactive 19 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L00351,BBB,call,0.868,0.85-0.88,inactive 16 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01243,BBB,call,0.867,0.85-0.88,inactive 20 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01592,CCC,call,0.867,0.85-0.87,inactive 23 days; missed a due assessment; no early score yet; sharp activity drop
+L01468,CCC,call,0.867,0.84-0.89,model risk only
+L02531,CCC,call,0.867,0.86-0.88,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L05698,FFF,call,0.867,0.85-0.89,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop
+L01442,CCC,call,0.866,0.85-0.87,inactive 17 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L05146,FFF,call,0.866,0.85-0.89,inactive 29 days; no early score yet; unusually low engagement
+L01531,CCC,call,0.866,0.85-0.88,missed a due assessment; no early score yet; unusually low engagement
+L03165,DDD,call,0.865,0.84-0.88,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L01808,CCC,call,0.865,0.84-0.88,early score 20
+L01928,CCC,call,0.865,0.83-0.89,early score 30
+L04614,FFF,call,0.865,0.85-0.89,no early score yet; 3 previous attempt(s)
+L01554,CCC,call,0.865,0.83-0.89,early score 20
+L01325,CCC,call,0.864,0.83-0.89,early score 30; sharp activity drop
+L01789,CCC,call,0.864,0.83-0.90,early score 30
+L00779,BBB,call,0.863,0.84-0.87,inactive 26 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L03000,DDD,call,0.863,0.85-0.88,inactive 21 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L04993,FFF,call,0.863,0.85-0.89,inactive 20 days; no early score yet; sharp activity drop; 1 previous attempt(s)
+L00871,BBB,call,0.863,0.85-0.88,inactive 29 days; unusually low engagement
+L01385,CCC,call,0.863,0.85-0.88,inactive 16 days; missed a due assessment; no early score yet; unusually low engagement
+L02866,DDD,call,0.863,0.85-0.88,inactive 17 days; no early score yet; sharp activity drop; 2 previous attempt(s)
+L02492,CCC,call,0.863,0.83-0.89,early score 20
+L00637,BBB,call,0.863,0.85-0.87,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02661,CCC,call,0.862,0.83-0.88,early score 30
+L00122,BBB,call,0.862,0.83-0.90,inactive 29 days; unusually low engagement; 6 previous attempt(s)
+L01960,CCC,call,0.862,0.83-0.88,inactive 19 days; missed a due assessment; no early score yet; sharp activity drop
+L02777,CCC,call,0.862,0.83-0.89,early score 20; sharp activity drop
+L05652,FFF,call,0.861,0.84-0.89,inactive 29 days; no early score yet; unusually low engagement
+L02247,CCC,call,0.861,0.83-0.88,model risk only
+L00013,BBB,call,0.861,0.85-0.88,inactive 14 days; missed a due assessment; no early score yet; sharp activity drop; 2 previous attempt(s)
+L00725,BBB,call,0.861,0.85-0.87,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L03212,DDD,call,0.861,0.85-0.88,inactive 29 days; no early score yet; unusually low engagement
+L00344,BBB,call,0.86,0.85-0.88,missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L00373,BBB,call,0.86,0.85-0.88,missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00108,BBB,call,0.86,0.84-0.89,early score 33
+L01803,CCC,call,0.859,0.83-0.88,early score 30
+L01134,BBB,call,0.859,0.82-0.88,inactive 29 days; unusually low engagement
+L02324,CCC,call,0.859,0.85-0.87,inactive 14 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L05615,FFF,call,0.859,0.84-0.89,no early score yet; unusually low engagement; 1 previous attempt(s)
+L02632,CCC,call,0.859,0.83-0.88,early score 10
+L04462,FFF,call,0.859,0.84-0.89,inactive 29 days; no early score yet; unusually low engagement
+L02861,DDD,call,0.858,0.84-0.91,no early score yet; 6 previous attempt(s)
+L01523,CCC,call,0.858,0.83-0.88,early score 20
+L01266,BBB,call,0.858,0.84-0.88,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02828,DDD,call,0.857,0.84-0.88,inactive 14 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03285,DDD,call,0.857,0.84-0.87,inactive 25 days; no early score yet; unusually low engagement; sharp activity drop
+L00074,BBB,call,0.856,0.84-0.88,missed a due assessment; no early score yet; sharp activity drop; 3 previous attempt(s)
+L05682,FFF,call,0.856,0.83-0.89,inactive 29 days; no early score yet; unusually low engagement
+L00358,BBB,call,0.856,0.83-0.89,1 previous attempt(s)
+L04709,FFF,call,0.856,0.84-0.88,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop
+L00203,BBB,call,0.856,0.84-0.87,inactive 26 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02649,CCC,call,0.856,0.83-0.88,early score 20
+L01378,CCC,call,0.855,0.82-0.88,early score 30
+L01700,CCC,call,0.855,0.82-0.88,model risk only
+L01361,CCC,call,0.855,0.83-0.87,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01319,CCC,call,0.854,0.82-0.88,early score 10
+L05208,FFF,call,0.854,0.84-0.88,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop
+L00064,BBB,call,0.854,0.83-0.88,inactive 17 days; missed a due assessment; no early score yet; sharp activity drop; 1 previous attempt(s)
+L02560,CCC,call,0.854,0.82-0.88,model risk only
+L03765,DDD,call,0.854,0.84-0.87,inactive 29 days; no early score yet; unusually low engagement
+L03409,DDD,call,0.853,0.84-0.87,inactive 29 days; no early score yet; unusually low engagement
+L02299,CCC,call,0.853,0.83-0.88,early score 20
+L03599,DDD,call,0.853,0.84-0.87,inactive 29 days; no early score yet; unusually low engagement
+L01869,CCC,call,0.853,0.82-0.89,early score 30; sharp activity drop
+L01723,CCC,call,0.853,0.81-0.89,early score 20
+L01613,CCC,call,0.853,0.82-0.88,early score 30
+L04458,FFF,call,0.853,0.84-0.88,no early score yet; unusually low engagement; 1 previous attempt(s)
+L01305,CCC,call,0.852,0.81-0.89,early score 30
+L02870,DDD,call,0.852,0.84-0.87,inactive 29 days; no early score yet; unusually low engagement
+L01227,BBB,call,0.852,0.84-0.87,missed a due assessment; no early score yet; 2 previous attempt(s)
+L01515,CCC,call,0.85,0.81-0.88,early score 30; sharp activity drop
+L01942,CCC,call,0.85,0.82-0.88,early score 30
+L00909,BBB,call,0.85,0.84-0.86,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02925,DDD,call,0.848,0.83-0.86,inactive 18 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02698,CCC,call,0.848,0.79-0.89,early score 30
+L02702,CCC,call,0.848,0.82-0.87,early score 20
+L01952,CCC,call,0.848,0.82-0.88,early score 30
+L02302,CCC,call,0.848,0.83-0.86,inactive 19 days; missed a due assessment; no early score yet; sharp activity drop
+L01471,CCC,call,0.848,0.81-0.87,model risk only
+L01365,CCC,call,0.848,0.82-0.88,early score 20
+L03844,EEE,call,0.846,0.82-0.88,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L01280,CCC,call,0.846,0.81-0.87,early score 30
+L03755,DDD,call,0.846,0.83-0.86,inactive 23 days; no early score yet; unusually low engagement
+L00940,BBB,call,0.845,0.83-0.86,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02279,CCC,call,0.845,0.81-0.88,early score 30
+L04014,EEE,call,0.845,0.82-0.88,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02467,CCC,call,0.845,0.81-0.87,early score 30
+L03237,DDD,call,0.844,0.82-0.86,no early score yet; unusually low engagement; 1 previous attempt(s)
+L02934,DDD,call,0.844,0.82-0.86,inactive 25 days; no early score yet; unusually low engagement; sharp activity drop
+L02010,CCC,call,0.843,0.82-0.87,early score 30
+L05646,FFF,call,0.843,0.83-0.86,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop
+L03045,DDD,call,0.843,0.82-0.86,no early score yet; unusually low engagement; 1 previous attempt(s)
+L02376,CCC,call,0.843,0.80-0.88,early score 30
+L04644,FFF,call,0.843,0.83-0.87,no early score yet; 2 previous attempt(s)
+L01911,CCC,call,0.843,0.81-0.86,early score 30
+L04752,FFF,call,0.843,0.82-0.87,no early score yet; unusually low engagement; 1 previous attempt(s)
+L00536,BBB,call,0.843,0.83-0.86,inactive 25 days; missed a due assessment; no early score yet; sharp activity drop
+L04775,FFF,call,0.843,0.83-0.87,no early score yet; 1 previous attempt(s)
+L00568,BBB,call,0.842,0.82-0.85,inactive 22 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L01593,CCC,call,0.841,0.81-0.87,early score 30
+L04839,FFF,call,0.841,0.82-0.87,no early score yet; 1 previous attempt(s)
+L02716,CCC,call,0.84,0.81-0.86,early score 30
+L04642,FFF,call,0.84,0.81-0.88,no early score yet; 2 previous attempt(s)
+L01930,CCC,call,0.84,0.81-0.87,model risk only
+L04468,FFF,call,0.84,0.83-0.86,no early score yet
+L00893,BBB,call,0.839,0.83-0.85,inactive 18 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L00720,BBB,call,0.838,0.82-0.86,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L01882,CCC,call,0.838,0.80-0.87,early score 20; sharp activity drop
+L03760,DDD,call,0.838,0.82-0.85,inactive 23 days; no early score yet; unusually low engagement; sharp activity drop
+L04787,FFF,call,0.837,0.82-0.86,no early score yet; 1 previous attempt(s)
+L02067,CCC,call,0.837,0.80-0.87,early score 30
+L04449,FFF,call,0.836,0.81-0.86,inactive 25 days; no early score yet; sharp activity drop
+L03193,DDD,call,0.836,0.82-0.85,inactive 20 days; no early score yet; unusually low engagement; sharp activity drop
+L02766,CCC,call,0.836,0.80-0.87,early score 20
+L05003,FFF,call,0.835,0.82-0.86,no early score yet; 1 previous attempt(s)
+L01703,CCC,call,0.835,0.82-0.84,missed a due assessment; no early score yet; unusually low engagement
+L00199,BBB,call,0.835,0.80-0.88,inactive 17 days; sharp activity drop; 4 previous attempt(s)
+L02525,CCC,call,0.835,0.80-0.87,early score 30
+L03116,DDD,call,0.835,0.81-0.87,no early score yet; 2 previous attempt(s)
+L04924,FFF,call,0.835,0.82-0.87,no early score yet; 1 previous attempt(s)
+L05590,FFF,call,0.834,0.81-0.88,inactive 14 days; no early score yet; sharp activity drop; 2 previous attempt(s)
+L03675,DDD,call,0.834,0.82-0.85,inactive 18 days; no early score yet; sharp activity drop; 1 previous attempt(s)
+L04645,FFF,call,0.834,0.82-0.86,inactive 17 days; no early score yet; sharp activity drop
+L00535,BBB,call,0.833,0.82-0.85,missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00832,BBB,call,0.833,0.80-0.86,sharp activity drop
+L02335,CCC,call,0.833,0.79-0.86,model risk only
+L04066,EEE,call,0.833,0.81-0.86,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00599,BBB,call,0.832,0.81-0.86,inactive 29 days; missed a due assessment; no early score yet; unusually low engagement
+L00089,BBB,call,0.832,0.82-0.86,missed a due assessment; no early score yet; unusually low engagement; 2 previous attempt(s)
+L00626,BBB,call,0.832,0.80-0.85,inactive 29 days; unusually low engagement
+L01676,CCC,call,0.832,0.78-0.86,early score 30
+L05695,FFF,call,0.832,0.82-0.86,inactive 22 days; no early score yet; sharp activity drop
+L01439,CCC,call,0.831,0.80-0.86,early score 30
+L05659,FFF,call,0.831,0.82-0.87,no early score yet; 1 previous attempt(s)
+L04719,FFF,call,0.831,0.81-0.88,no early score yet; sharp activity drop; 2 previous attempt(s)
+L00810,BBB,call,0.831,0.81-0.84,inactive 21 days; missed a due assessment; no early score yet; sharp activity drop
+L03243,DDD,call,0.831,0.81-0.85,no early score yet; sharp activity drop; 1 previous attempt(s)
+L01217,BBB,call,0.831,0.82-0.85,missed a due assessment; no early score yet; unusually low engagement
+L02826,DDD,call,0.83,0.81-0.84,inactive 26 days; no early score yet; sharp activity drop
+L02187,CCC,call,0.83,0.79-0.85,model risk only
+L02729,CCC,call,0.83,0.79-0.88,early score 10
+L05001,FFF,call,0.83,0.80-0.87,no early score yet; 1 previous attempt(s)
+L05187,FFF,call,0.83,0.82-0.86,inactive 18 days; no early score yet; unusually low engagement
+L04676,FFF,call,0.83,0.81-0.86,no early score yet; unusually low engagement; 1 previous attempt(s)
+L00131,BBB,call,0.829,0.82-0.85,inactive 24 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L02572,CCC,call,0.828,0.80-0.85,early score 30
+L01380,CCC,call,0.828,0.80-0.84,missed a due assessment; no early score yet
+L00540,BBB,call,0.828,0.81-0.84,inactive 26 days; unusually low engagement; sharp activity drop
+L01343,CCC,call,0.827,0.81-0.84,missed a due assessment; no early score yet
+L02150,CCC,call,0.826,0.81-0.84,missed a due assessment; no early score yet; unusually low engagement
+L02676,CCC,call,0.826,0.78-0.86,model risk only
+L00245,BBB,call,0.826,0.80-0.86,missed a due assessment; no early score yet; 2 previous attempt(s)
+L04879,FFF,call,0.825,0.81-0.86,no early score yet
+L03114,DDD,call,0.825,0.81-0.84,no early score yet; sharp activity drop; 1 previous attempt(s)
+L01288,CCC,call,0.825,0.78-0.86,early score 20
+L01855,CCC,call,0.825,0.79-0.85,model risk only
+L02855,DDD,call,0.825,0.79-0.84,inactive 18 days; no early score yet; sharp activity drop; 1 previous attempt(s)
+L01985,CCC,call,0.825,0.79-0.85,unusually low engagement
+L00235,BBB,call,0.824,0.79-0.84,missed a due assessment; no early score yet
+L03112,DDD,call,0.823,0.80-0.84,inactive 24 days; no early score yet; unusually low engagement
+L01932,CCC,call,0.823,0.79-0.86,early score 10
+L00205,BBB,call,0.823,0.80-0.86,inactive 23 days; missed a due assessment; no early score yet; sharp activity drop
+L01967,CCC,call,0.822,0.78-0.84,missed a due assessment; no early score yet
+L01438,CCC,call,0.822,0.79-0.85,model risk only
+L02818,DDD,call,0.822,0.81-0.85,inactive 14 days; no early score yet; sharp activity drop; 2 previous attempt(s)
+L03346,DDD,call,0.822,0.80-0.83,inactive 25 days; no early score yet; sharp activity drop
+L01884,CCC,call,0.822,0.80-0.84,missed a due assessment; no early score yet; unusually low engagement
+L01277,BBB,call,0.822,0.79-0.85,1 previous attempt(s)
+L05520,FFF,call,0.822,0.81-0.85,inactive 18 days; no early score yet; sharp activity drop
+L02584,CCC,call,0.822,0.78-0.85,early score 20
+L02243,CCC,call,0.822,0.81-0.83,missed a due assessment; no early score yet; unusually low engagement
+L00900,BBB,call,0.822,0.81-0.83,inactive 15 days; missed a due assessment; no early score yet; sharp activity drop
+L01482,CCC,call,0.822,0.76-0.86,model risk only
+L01770,CCC,call,0.821,0.79-0.84,missed a due assessment; no early score yet; unusually low engagement
+L05593,FFF,alert,0.821,0.81-0.86,2 previous attempt(s)
+L02288,CCC,alert,0.821,0.80-0.83,missed a due assessment; no early score yet; unusually low engagement
+L03069,DDD,alert,0.82,0.81-0.84,no early score yet; 2 previous attempt(s)
+L01587,CCC,alert,0.82,0.79-0.85,model risk only
+L03106,DDD,alert,0.82,0.81-0.84,no early score yet; 1 previous attempt(s)
+L00607,BBB,alert,0.819,0.80-0.84,missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04795,FFF,alert,0.819,0.80-0.86,no early score yet; 2 previous attempt(s)
+L05647,FFF,alert,0.819,0.80-0.85,no early score yet; 1 previous attempt(s)
+L02417,CCC,alert,0.819,0.79-0.85,model risk only
+L04925,FFF,alert,0.819,0.80-0.85,no early score yet; sharp activity drop; 1 previous attempt(s)
+L01213,BBB,alert,0.818,0.80-0.84,missed a due assessment; no early score yet; unusually low engagement
+L01602,CCC,alert,0.818,0.77-0.84,model risk only
+L02005,CCC,alert,0.817,0.77-0.84,model risk only
+L01320,CCC,alert,0.816,0.77-0.85,early score 30
+L01403,CCC,alert,0.816,0.80-0.83,missed a due assessment; no early score yet
+L05453,FFF,alert,0.816,0.80-0.85,no early score yet; sharp activity drop
+L02419,CCC,alert,0.816,0.76-0.86,early score 30
+L01707,CCC,alert,0.816,0.78-0.84,model risk only
+L02323,CCC,alert,0.816,0.78-0.84,early score 30
+L02195,CCC,alert,0.815,0.77-0.85,early score 20
+L02138,CCC,alert,0.815,0.79-0.83,missed a due assessment; no early score yet
+L01301,CCC,alert,0.815,0.78-0.84,model risk only
+L02008,CCC,alert,0.815,0.76-0.85,model risk only
+L01391,CCC,alert,0.815,0.76-0.86,early score 30
+L04596,FFF,alert,0.815,0.80-0.84,no early score yet; 1 previous attempt(s)
+L00285,BBB,alert,0.815,0.79-0.84,inactive 19 days; missed a due assessment; no early score yet; sharp activity drop
+L02611,CCC,alert,0.815,0.79-0.82,missed a due assessment; no early score yet
+L00498,BBB,alert,0.814,0.80-0.84,missed a due assessment; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04541,FFF,alert,0.814,0.80-0.86,no early score yet; 3 previous attempt(s)
+L01685,CCC,alert,0.814,0.79-0.83,missed a due assessment; no early score yet
+L03971,EEE,alert,0.814,0.78-0.84,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L04981,FFF,alert,0.814,0.80-0.84,no early score yet; unusually low engagement
+L02159,CCC,alert,0.814,0.77-0.84,early score 30
+L03173,DDD,alert,0.814,0.80-0.83,inactive 23 days; no early score yet; sharp activity drop
+L01988,CCC,alert,0.814,0.80-0.83,missed a due assessment; no early score yet; unusually low engagement
+L01451,CCC,alert,0.813,0.77-0.84,early score 30
+L00861,BBB,alert,0.813,0.80-0.83,inactive 19 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L00492,BBB,alert,0.813,0.80-0.83,missed a due assessment; no early score yet; 1 previous attempt(s)
+L00190,BBB,alert,0.812,0.79-0.84,unusually low engagement; 3 previous attempt(s)
+L01600,CCC,alert,0.812,0.77-0.84,model risk only
+L02215,CCC,alert,0.812,0.80-0.82,inactive 16 days; missed a due assessment; no early score yet; sharp activity drop
+L02066,CCC,alert,0.812,0.76-0.85,model risk only
+L00619,BBB,alert,0.812,0.80-0.82,inactive 14 days; missed a due assessment; no early score yet; unusually low engagement; sharp activity drop
+L03388,DDD,alert,0.811,0.80-0.83,inactive 19 days; no early score yet; unusually low engagement; sharp activity drop
+L00963,BBB,alert,0.811,0.80-0.83,inactive 25 days; unusually low engagement; sharp activity drop
+L01457,CCC,alert,0.811,0.77-0.84,model risk only
+L02932,DDD,alert,0.811,0.81-0.84,no early score yet; 3 previous attempt(s)
+L05053,FFF,alert,0.811,0.80-0.85,early score 34
+L00784,BBB,alert,0.811,0.79-0.83,inactive 23 days; missed a due assessment; no early score yet; sharp activity drop
+L02998,DDD,alert,0.811,0.79-0.83,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop
+L01541,CCC,alert,0.811,0.76-0.85,early score 30; sharp activity drop
+L04509,FFF,alert,0.811,0.78-0.86,no early score yet; 2 previous attempt(s)
+L01751,CCC,alert,0.81,0.78-0.84,early score 30
+L01890,CCC,alert,0.81,0.77-0.84,early score 30
+L04559,FFF,alert,0.81,0.78-0.85,inactive 21 days; sharp activity drop
+L02267,CCC,alert,0.81,0.78-0.82,missed a due assessment; no early score yet
+L00141,BBB,alert,0.809,0.79-0.83,1 previous attempt(s)
+L01643,CCC,alert,0.809,0.77-0.84,model risk only
+L03043,DDD,alert,0.809,0.79-0.83,no early score yet; 1 previous attempt(s)
+L00145,BBB,alert,0.809,0.79-0.84,inactive 15 days; unusually low engagement; sharp activity drop; 2 previous attempt(s)
+L05606,FFF,alert,0.809,0.80-0.84,no early score yet; 1 previous attempt(s)
+L01323,CCC,alert,0.809,0.76-0.85,early score 20
+L00519,BBB,alert,0.809,0.79-0.83,inactive 17 days; missed a due assessment; no early score yet; sharp activity drop
+L00243,BBB,alert,0.809,0.79-0.83,inactive 25 days; unusually low engagement; sharp activity drop
+L00185,BBB,alert,0.808,0.78-0.83,missed a due assessment; no early score yet; unusually low engagement
+L02574,CCC,alert,0.808,0.76-0.85,inactive 18 days; sharp activity drop
+L01975,CCC,alert,0.808,0.76-0.84,model risk only
+L02802,DDD,alert,0.808,0.78-0.84,no early score yet; 1 previous attempt(s)
+L05115,FFF,alert,0.808,0.79-0.83,no early score yet
+L02220,CCC,alert,0.807,0.77-0.83,early score 30
+L03646,DDD,alert,0.807,0.79-0.82,inactive 20 days; no early score yet; sharp activity drop
+L04160,EEE,alert,0.807,0.78-0.84,inactive 29 days; no early score yet; unusually low engagement
+L02083,CCC,alert,0.807,0.79-0.82,missed a due assessment; no early score yet; unusually low engagement
+L03691,DDD,alert,0.807,0.78-0.83,no early score yet; sharp activity drop; 1 previous attempt(s)
+L03865,EEE,alert,0.806,0.77-0.84,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05396,FFF,alert,0.806,0.80-0.83,no early score yet
+L03162,DDD,alert,0.806,0.79-0.82,no early score yet; 1 previous attempt(s)
+L04880,FFF,alert,0.806,0.78-0.83,inactive 23 days; no early score yet; sharp activity drop
+L02255,CCC,alert,0.805,0.75-0.84,model risk only
+L01493,CCC,alert,0.805,0.79-0.82,missed a due assessment; no early score yet; unusually low engagement
+L01062,BBB,alert,0.805,0.77-0.83,model risk only
+L01749,CCC,alert,0.804,0.77-0.83,model risk only
+L03161,DDD,alert,0.804,0.79-0.82,inactive 23 days; no early score yet; sharp activity drop
+L01148,BBB,alert,0.804,0.79-0.82,inactive 16 days; missed a due assessment; no early score yet; sharp activity drop
+L01159,BBB,alert,0.804,0.79-0.82,missed a due assessment; no early score yet
+L05124,FFF,alert,0.804,0.79-0.83,no early score yet
+L03982,EEE,alert,0.804,0.78-0.84,inactive 29 days; no early score yet; unusually low engagement
+L01161,BBB,alert,0.804,0.78-0.83,missed a due assessment; no early score yet; 1 previous attempt(s)
+L02293,CCC,alert,0.804,0.76-0.83,sharp activity drop
+L03190,DDD,alert,0.804,0.79-0.82,no early score yet; sharp activity drop; 1 previous attempt(s)
+L03802,DDD,alert,0.803,0.78-0.83,no early score yet; unusually low engagement; 1 previous attempt(s)
+L00937,BBB,alert,0.803,0.79-0.82,inactive 17 days; unusually low engagement; sharp activity drop
+L03425,DDD,alert,0.803,0.78-0.82,inactive 24 days; no early score yet; sharp activity drop
+L02553,CCC,alert,0.803,0.76-0.83,early score 30
+L01668,CCC,alert,0.803,0.77-0.84,model risk only
+L03939,EEE,alert,0.803,0.78-0.83,inactive 26 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L00629,BBB,alert,0.803,0.79-0.82,early score 38
+L00304,BBB,alert,0.803,0.78-0.82,missed a due assessment; no early score yet; unusually low engagement
+L05648,FFF,alert,0.802,0.78-0.83,inactive 18 days; no early score yet; sharp activity drop
+L02605,CCC,alert,0.802,0.79-0.82,inactive 15 days; missed a due assessment; no early score yet; sharp activity drop
+L01244,BBB,alert,0.802,0.77-0.82,inactive 29 days; unusually low engagement
+L02446,CCC,alert,0.801,0.78-0.81,missed a due assessment; no early score yet; sharp activity drop
+L00345,BBB,alert,0.801,0.79-0.82,missed a due assessment; no early score yet; 1 previous attempt(s)
+L01765,CCC,alert,0.801,0.76-0.83,model risk only
+L01001,BBB,alert,0.801,0.79-0.82,inactive 15 days; missed a due assessment; no early score yet; sharp activity drop
+L01383,CCC,alert,0.8,0.76-0.82,model risk only
+L04528,FFF,alert,0.8,0.79-0.83,no early score yet; 1 previous attempt(s)
+L03022,DDD,alert,0.8,0.79-0.82,no early score yet; 2 previous attempt(s)
+L00922,BBB,alert,0.8,0.78-0.82,inactive 16 days; sharp activity drop
+L01386,CCC,alert,0.8,0.75-0.83,early score 30
+L02635,CCC,alert,0.799,0.77-0.82,model risk only
+L03264,DDD,alert,0.799,0.78-0.83,early score 12
+L01839,CCC,alert,0.799,0.75-0.83,model risk only
+L05030,FFF,alert,0.799,0.79-0.82,no early score yet
+L02294,CCC,alert,0.799,0.75-0.83,model risk only
+L05182,FFF,alert,0.799,0.78-0.83,inactive 19 days; no early score yet; sharp activity drop
+L02152,CCC,alert,0.799,0.76-0.82,missed a due assessment; no early score yet
+L01994,CCC,alert,0.799,0.75-0.83,early score 30
+L04139,EEE,alert,0.799,0.77-0.83,inactive 29 days; no early score yet; unusually low engagement
+L03929,EEE,alert,0.799,0.77-0.83,inactive 29 days; no early score yet; unusually low engagement
+L00457,BBB,alert,0.798,0.79-0.82,1 previous attempt(s)
+L04493,FFF,alert,0.798,0.78-0.83,no early score yet; 1 previous attempt(s)
+L03946,EEE,alert,0.798,0.77-0.83,inactive 29 days; no early score yet; unusually low engagement
+L01760,CCC,alert,0.798,0.75-0.84,model risk only
+L02886,DDD,alert,0.797,0.79-0.82,no early score yet; 2 previous attempt(s)
+L05048,FFF,alert,0.797,0.79-0.82,no early score yet
+L04380,EEE,alert,0.797,0.76-0.83,inactive 29 days; no early score yet; unusually low engagement
+L01996,CCC,alert,0.797,0.76-0.81,missed a due assessment; no early score yet
+L01588,CCC,alert,0.797,0.79-0.81,missed a due assessment; no early score yet
+L01743,CCC,alert,0.797,0.75-0.83,model risk only
+L02232,CCC,alert,0.796,0.75-0.83,model risk only
+L01944,CCC,alert,0.796,0.77-0.81,missed a due assessment; no early score yet
+L04885,FFF,alert,0.796,0.78-0.84,model risk only
+L02581,CCC,alert,0.796,0.75-0.83,model risk only
+L04876,FFF,alert,0.796,0.79-0.83,no early score yet; 1 previous attempt(s)
+L04735,FFF,alert,0.796,0.78-0.84,no early score yet; 3 previous attempt(s)
+L05298,FFF,alert,0.796,0.78-0.81,no early score yet
+L02454,CCC,alert,0.796,0.74-0.82,model risk only
+L02266,CCC,alert,0.796,0.77-0.81,missed a due assessment; no early score yet
+L05008,FFF,alert,0.795,0.77-0.84,no early score yet; 1 previous attempt(s)
+L02216,CCC,alert,0.795,0.77-0.81,inactive 14 days; missed a due assessment; no early score yet; sharp activity drop
+L01661,CCC,alert,0.795,0.75-0.83,model risk only
+L05411,FFF,alert,0.795,0.77-0.83,no early score yet; unusually low engagement
+L01659,CCC,alert,0.795,0.75-0.82,model risk only
+L00820,BBB,alert,0.794,0.78-0.81,inactive 23 days; unusually low engagement; sharp activity drop
+L03201,DDD,alert,0.794,0.78-0.81,no early score yet; 1 previous attempt(s)
+L02947,DDD,alert,0.794,0.79-0.82,no early score yet; 2 previous attempt(s)
+L02669,CCC,alert,0.794,0.77-0.80,missed a due assessment; no early score yet
+L01462,CCC,alert,0.794,0.77-0.80,missed a due assessment; no early score yet
+L01909,CCC,alert,0.794,0.77-0.81,missed a due assessment; no early score yet
+L01437,CCC,alert,0.794,0.78-0.80,missed a due assessment; no early score yet
+L02734,CCC,alert,0.793,0.75-0.82,early score 30
+L03981,EEE,alert,0.793,0.76-0.82,inactive 29 days; no early score yet; unusually low engagement
+L05444,FFF,alert,0.793,0.77-0.82,inactive 19 days; no early score yet; sharp activity drop
+L05670,FFF,alert,0.792,0.77-0.83,no early score yet; sharp activity drop; 1 previous attempt(s)
+L04400,EEE,alert,0.792,0.76-0.82,inactive 29 days; no early score yet; unusually low engagement
+L02935,DDD,alert,0.792,0.75-0.82,no early score yet
+L02885,DDD,alert,0.791,0.78-0.82,no early score yet; 2 previous attempt(s)
+L01558,CCC,alert,0.791,0.74-0.83,model risk only
+L03847,EEE,alert,0.791,0.76-0.82,inactive 29 days; no early score yet; unusually low engagement
+L02241,CCC,alert,0.791,0.75-0.82,early score 30
+L02048,CCC,alert,0.791,0.77-0.81,missed a due assessment; no early score yet
+L02254,CCC,alert,0.791,0.78-0.81,missed a due assessment; no early score yet
+L01312,CCC,alert,0.791,0.75-0.82,early score 30
+L01795,CCC,alert,0.791,0.77-0.81,missed a due assessment; no early score yet; sharp activity drop
+L05668,FFF,alert,0.791,0.78-0.82,no early score yet
+L01865,CCC,alert,0.791,0.76-0.83,model risk only
+L04740,FFF,alert,0.791,0.78-0.84,no early score yet; 2 previous attempt(s)
+L03332,DDD,alert,0.79,0.77-0.81,no early score yet
+L01864,CCC,alert,0.79,0.73-0.82,model risk only
+L00097,BBB,alert,0.79,0.78-0.81,missed a due assessment; no early score yet
+L02644,CCC,alert,0.79,0.75-0.82,model risk only
+L03037,DDD,alert,0.79,0.78-0.81,no early score yet; 1 previous attempt(s)
+L03002,DDD,alert,0.789,0.77-0.81,no early score yet; 1 previous attempt(s)
+L01744,CCC,alert,0.789,0.74-0.82,early score 30
+L03187,DDD,alert,0.789,0.77-0.82,no early score yet; unusually low engagement
+L00477,BBB,alert,0.789,0.77-0.82,unusually low engagement; 1 previous attempt(s)
+L02378,CCC,alert,0.789,0.75-0.82,early score 30; sharp activity drop
+L03966,EEE,alert,0.788,0.75-0.82,inactive 29 days; no early score yet; unusually low engagement
+L01680,CCC,alert,0.788,0.77-0.80,missed a due assessment; no early score yet
+L02974,DDD,alert,0.788,0.76-0.82,no early score yet; 2 previous attempt(s)
+L01585,CCC,alert,0.788,0.76-0.81,missed a due assessment; no early score yet
+L05010,FFF,alert,0.788,0.77-0.82,no early score yet; unusually low engagement
+L03421,DDD,alert,0.788,0.77-0.81,inactive 16 days; no early score yet; sharp activity drop
+L02688,CCC,alert,0.788,0.73-0.82,missed a due assessment; no early score yet
+L05084,FFF,alert,0.787,0.76-0.82,inactive 21 days; sharp activity drop
+L05511,FFF,alert,0.787,0.77-0.81,no early score yet; sharp activity drop
+L02650,CCC,alert,0.786,0.75-0.82,early score 30
+L05252,FFF,alert,0.786,0.77-0.82,no early score yet; unusually low engagement
+L04809,FFF,alert,0.786,0.77-0.83,no early score yet; 2 previous attempt(s)
+L02438,CCC,alert,0.786,0.74-0.82,model risk only
+L02097,CCC,alert,0.786,0.76-0.80,missed a due assessment; no early score yet
+L01395,CCC,alert,0.786,0.74-0.84,sharp activity drop
+L02541,CCC,alert,0.786,0.74-0.81,model risk only
+L04292,EEE,alert,0.786,0.75-0.81,inactive 29 days; no early score yet; unusually low engagement
+L03855,EEE,alert,0.785,0.75-0.81,inactive 29 days; no early score yet; unusually low engagement
+L01719,CCC,alert,0.785,0.75-0.81,missed a due assessment; no early score yet
+L01726,CCC,alert,0.784,0.77-0.80,missed a due assessment; no early score yet
+L02086,CCC,alert,0.784,0.74-0.81,model risk only
+L05630,FFF,alert,0.784,0.77-0.83,no early score yet; 3 previous attempt(s)
+L00119,BBB,alert,0.784,0.77-0.81,inactive 15 days; sharp activity drop
+L00990,BBB,alert,0.784,0.76-0.81,missed a due assessment; no early score yet; unusually low engagement
+L00895,BBB,alert,0.784,0.76-0.80,inactive 29 days; unusually low engagement
+L04949,FFF,alert,0.784,0.77-0.81,no early score yet; 1 previous attempt(s)
+L01409,CCC,alert,0.784,0.73-0.82,model risk only
+L01510,CCC,alert,0.783,0.73-0.82,model risk only
+L04669,FFF,alert,0.783,0.77-0.82,no early score yet; 2 previous attempt(s)
+L01569,CCC,alert,0.783,0.75-0.81,model risk only
+L02741,CCC,alert,0.782,0.73-0.82,model risk only
+L02665,CCC,alert,0.782,0.73-0.81,model risk only
+L01321,CCC,alert,0.782,0.72-0.83,model risk only
+L00302,BBB,alert,0.782,0.77-0.80,missed a due assessment; no early score yet; 1 previous attempt(s)
+L04737,FFF,alert,0.782,0.77-0.81,no early score yet; 1 previous attempt(s)
+L03857,EEE,alert,0.782,0.75-0.81,inactive 29 days; no early score yet; unusually low engagement
+L03619,DDD,alert,0.782,0.76-0.80,inactive 16 days; no early score yet; sharp activity drop
+L02613,CCC,alert,0.781,0.73-0.83,early score 20
+L05365,FFF,alert,0.781,0.77-0.81,no early score yet
+L00738,BBB,alert,0.781,0.76-0.81,inactive 29 days; unusually low engagement
+L01918,CCC,alert,0.781,0.75-0.80,missed a due assessment; no early score yet
+L04003,EEE,alert,0.781,0.75-0.81,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03110,DDD,alert,0.781,0.77-0.81,no early score yet; 2 previous attempt(s)
+L00474,BBB,alert,0.781,0.76-0.80,missed a due assessment; no early score yet; 1 previous attempt(s)
+L00518,BBB,alert,0.781,0.76-0.81,inactive 16 days; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02185,CCC,alert,0.78,0.74-0.81,model risk only
+L02361,CCC,alert,0.779,0.76-0.80,missed a due assessment; no early score yet
+L01673,CCC,alert,0.779,0.74-0.81,early score 30
+L05708,FFF,alert,0.779,0.76-0.82,no early score yet; 2 previous attempt(s)
+L03191,DDD,alert,0.779,0.76-0.81,no early score yet; 1 previous attempt(s)
+L01914,CCC,alert,0.779,0.72-0.84,early score 20
+L02633,CCC,alert,0.778,0.72-0.82,model risk only
+L01432,CCC,alert,0.778,0.73-0.81,model risk only
+L01895,CCC,alert,0.778,0.75-0.79,missed a due assessment; no early score yet
+L02793,DDD,alert,0.777,0.76-0.81,no early score yet; sharp activity drop; 2 previous attempt(s)
+L03815,EEE,alert,0.777,0.75-0.80,inactive 29 days; no early score yet; unusually low engagement
+L01564,CCC,alert,0.777,0.75-0.79,missed a due assessment; no early score yet
+L01124,BBB,alert,0.777,0.74-0.81,unusually low engagement
+L02847,DDD,alert,0.777,0.75-0.80,no early score yet; 1 previous attempt(s)
+L02420,CCC,alert,0.777,0.73-0.80,model risk only
+L02915,DDD,alert,0.777,0.76-0.82,no early score yet; 4 previous attempt(s)
+L02045,CCC,alert,0.777,0.76-0.79,missed a due assessment; no early score yet
+L01684,CCC,alert,0.776,0.75-0.79,missed a due assessment; no early score yet
+L02827,DDD,alert,0.776,0.76-0.80,no early score yet; 1 previous attempt(s)
+L03042,DDD,alert,0.776,0.75-0.82,2 previous attempt(s)
+L04732,FFF,alert,0.776,0.75-0.82,no early score yet; 1 previous attempt(s)
+L04502,FFF,alert,0.776,0.76-0.80,no early score yet; 1 previous attempt(s)
+L03003,DDD,alert,0.775,0.76-0.79,no early score yet; 2 previous attempt(s)
+L04620,FFF,alert,0.775,0.76-0.80,no early score yet; 1 previous attempt(s)
+L02620,CCC,alert,0.775,0.76-0.79,missed a due assessment; no early score yet
+L01837,CCC,alert,0.775,0.74-0.79,missed a due assessment; no early score yet
+L04652,FFF,alert,0.775,0.76-0.81,no early score yet; 1 previous attempt(s)
+L00433,BBB,alert,0.775,0.73-0.80,missed a due assessment; no early score yet
+L01876,CCC,alert,0.775,0.73-0.81,model risk only
+L01290,CCC,alert,0.775,0.73-0.81,model risk only
+L04793,FFF,alert,0.774,0.76-0.80,no early score yet; 1 previous attempt(s)
+L01553,CCC,alert,0.774,0.73-0.79,model risk only
+L04548,FFF,alert,0.774,0.75-0.80,no early score yet; sharp activity drop
+L03192,DDD,alert,0.774,0.76-0.80,no early score yet; 1 previous attempt(s)
+L02153,CCC,alert,0.773,0.74-0.80,missed a due assessment; no early score yet
+L00910,BBB,alert,0.773,0.75-0.80,missed a due assessment; no early score yet; unusually low engagement
+L01208,BBB,alert,0.773,0.73-0.81,unusually low engagement
+L04618,FFF,alert,0.773,0.76-0.81,no early score yet; 1 previous attempt(s)
+L04717,FFF,alert,0.773,0.76-0.80,no early score yet; 1 previous attempt(s)
+L05113,FFF,alert,0.773,0.76-0.80,inactive 16 days; no early score yet; sharp activity drop
+L01958,CCC,alert,0.773,0.71-0.82,model risk only
+L03914,EEE,alert,0.772,0.75-0.80,inactive 29 days; no early score yet; unusually low engagement
+L03758,DDD,alert,0.772,0.76-0.80,no early score yet; 2 previous attempt(s)
+L01739,CCC,alert,0.772,0.76-0.79,missed a due assessment; no early score yet
+L02443,CCC,alert,0.772,0.72-0.80,model risk only
+L04110,EEE,alert,0.772,0.75-0.80,inactive 29 days; no early score yet; unusually low engagement
+L04805,FFF,alert,0.772,0.76-0.80,no early score yet; 1 previous attempt(s)
+L01777,CCC,alert,0.772,0.74-0.79,missed a due assessment; no early score yet
+L02400,CCC,alert,0.771,0.76-0.78,missed a due assessment; no early score yet
+L01486,CCC,alert,0.771,0.76-0.78,missed a due assessment; no early score yet
+L03079,DDD,alert,0.771,0.76-0.80,no early score yet; 2 previous attempt(s)
+L02162,CCC,alert,0.771,0.75-0.78,missed a due assessment; no early score yet
+L05056,FFF,alert,0.771,0.75-0.80,no early score yet
+L01094,BBB,alert,0.771,0.75-0.79,missed a due assessment; no early score yet
+L05604,FFF,alert,0.771,0.75-0.79,no early score yet
+L02391,CCC,alert,0.77,0.72-0.81,model risk only
+L02060,CCC,alert,0.77,0.73-0.80,model risk only
+L05683,FFF,alert,0.77,0.76-0.80,no early score yet
+L03741,DDD,alert,0.77,0.76-0.80,no early score yet; 1 previous attempt(s)
+L02674,CCC,alert,0.77,0.74-0.78,inactive 15 days; missed a due assessment; no early score yet; sharp activity drop
+L04473,FFF,alert,0.77,0.75-0.82,no early score yet; 2 previous attempt(s)
+L03419,DDD,alert,0.77,0.75-0.79,inactive 19 days; no early score yet; sharp activity drop
+L00431,BBB,alert,0.769,0.75-0.79,missed a due assessment; no early score yet; 1 previous attempt(s)
+L02416,CCC,alert,0.769,0.73-0.81,model risk only
+L04482,FFF,alert,0.769,0.76-0.80,no early score yet; 1 previous attempt(s)
+L04594,FFF,alert,0.769,0.76-0.80,no early score yet; 1 previous attempt(s)
+L05663,FFF,alert,0.769,0.75-0.82,no early score yet; 3 previous attempt(s)
+L02539,CCC,alert,0.768,0.72-0.80,model risk only
+L02450,CCC,alert,0.768,0.74-0.78,missed a due assessment; no early score yet
+L03750,DDD,alert,0.768,0.76-0.79,no early score yet; 1 previous attempt(s)
+L03375,DDD,alert,0.768,0.75-0.79,no early score yet
+L02013,CCC,alert,0.768,0.71-0.82,model risk only
+L04845,FFF,alert,0.768,0.75-0.79,no early score yet
+L04095,EEE,alert,0.768,0.73-0.80,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop
+L04035,EEE,alert,0.768,0.74-0.80,inactive 28 days; no early score yet; unusually low engagement
+L00840,BBB,alert,0.768,0.72-0.80,inactive 18 days; unusually low engagement; sharp activity drop
+L01938,CCC,alert,0.767,0.71-0.80,model risk only
+L01332,CCC,alert,0.767,0.74-0.79,missed a due assessment; no early score yet; sharp activity drop
+L00277,BBB,alert,0.767,0.71-0.80,inactive 29 days; unusually low engagement
+L00677,BBB,alert,0.767,0.75-0.79,inactive 16 days; unusually low engagement
+L04431,FFF,alert,0.767,0.75-0.80,no early score yet
+L02712,CCC,alert,0.767,0.74-0.79,missed a due assessment; no early score yet
+L03146,DDD,alert,0.765,0.74-0.78,no early score yet; 1 previous attempt(s)
+L03085,DDD,alert,0.765,0.73-0.80,no early score yet; 2 previous attempt(s)
+L01335,CCC,alert,0.765,0.71-0.80,model risk only
+L02282,CCC,alert,0.765,0.75-0.78,missed a due assessment; no early score yet
+L02916,DDD,alert,0.765,0.74-0.78,no early score yet; 2 previous attempt(s)
+L02596,CCC,alert,0.765,0.71-0.80,sharp activity drop
+L02949,DDD,alert,0.765,0.75-0.79,no early score yet; 1 previous attempt(s)
+L01842,CCC,alert,0.765,0.74-0.78,missed a due assessment; no early score yet; sharp activity drop
+L02093,CCC,alert,0.765,0.71-0.82,early score 30
+L05419,FFF,alert,0.764,0.75-0.80,no early score yet
+L02765,CCC,alert,0.764,0.74-0.79,missed a due assessment; no early score yet
+L00462,BBB,alert,0.764,0.74-0.78,inactive 28 days; unusually low engagement; sharp activity drop
+L01791,CCC,alert,0.764,0.70-0.80,model risk only
+L05710,FFF,alert,0.764,0.73-0.80,no early score yet; 1 previous attempt(s)
+L05116,FFF,alert,0.764,0.75-0.79,no early score yet; sharp activity drop
+L01448,CCC,alert,0.763,0.72-0.80,early score 30
+L01567,CCC,alert,0.763,0.71-0.80,model risk only
+L00788,BBB,alert,0.763,0.75-0.80,early score 20
+L00378,BBB,alert,0.763,0.72-0.79,inactive 29 days; unusually low engagement
+L00172,BBB,alert,0.761,0.71-0.80,sharp activity drop
+L03203,DDD,alert,0.761,0.74-0.79,no early score yet; 1 previous attempt(s)
+L03258,DDD,alert,0.761,0.74-0.78,no early score yet; 1 previous attempt(s)
+L01670,CCC,alert,0.761,0.71-0.79,model risk only
+L03123,DDD,alert,0.761,0.75-0.78,no early score yet; 2 previous attempt(s)
+L03136,DDD,alert,0.76,0.74-0.77,no early score yet
+L00484,BBB,alert,0.76,0.72-0.79,missed a due assessment; no early score yet
+L04318,EEE,alert,0.76,0.72-0.80,inactive 29 days; no early score yet; unusually low engagement
+L01347,CCC,alert,0.76,0.71-0.80,model risk only
+L01023,BBB,alert,0.76,0.72-0.79,model risk only
+L01923,CCC,alert,0.759,0.70-0.81,model risk only
+L02104,CCC,alert,0.759,0.71-0.78,model risk only
+L02110,CCC,alert,0.758,0.74-0.77,missed a due assessment; no early score yet
+L01537,CCC,alert,0.758,0.73-0.78,missed a due assessment; no early score yet
+L02617,CCC,alert,0.758,0.70-0.81,model risk only
+L04906,FFF,alert,0.757,0.74-0.78,no early score yet
+L02181,CCC,alert,0.757,0.70-0.79,sharp activity drop
+L04815,FFF,alert,0.757,0.73-0.79,no early score yet
+L02325,CCC,alert,0.757,0.71-0.79,model risk only
+L03965,EEE,alert,0.756,0.72-0.81,inactive 20 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02920,DDD,alert,0.756,0.74-0.80,no early score yet; 3 previous attempt(s)
+L01966,CCC,alert,0.756,0.72-0.77,missed a due assessment; no early score yet
+L04945,FFF,alert,0.756,0.74-0.79,no early score yet; 1 previous attempt(s)
+L04927,FFF,alert,0.756,0.74-0.79,no early score yet
+L00855,BBB,alert,0.756,0.70-0.79,inactive 29 days; unusually low engagement
+L00091,BBB,alert,0.756,0.74-0.81,3 previous attempt(s)
+L02224,CCC,alert,0.755,0.71-0.81,early score 20
+L04804,FFF,alert,0.755,0.74-0.79,no early score yet; 1 previous attempt(s)
+L00075,BBB,alert,0.755,0.74-0.77,inactive 24 days; unusually low engagement; sharp activity drop
+L01879,CCC,alert,0.755,0.72-0.79,model risk only
+L05085,FFF,alert,0.754,0.73-0.79,no early score yet; sharp activity drop
+L05274,FFF,alert,0.754,0.72-0.79,inactive 19 days; no early score yet; sharp activity drop
+L01426,CCC,alert,0.754,0.70-0.79,model risk only
+L01174,BBB,alert,0.753,0.74-0.78,missed a due assessment; no early score yet; 1 previous attempt(s)
+L01177,BBB,alert,0.753,0.74-0.77,missed a due assessment; no early score yet; sharp activity drop
+L03800,DDD,alert,0.753,0.74-0.78,no early score yet; 1 previous attempt(s)
+L04970,FFF,alert,0.753,0.72-0.80,no early score yet; sharp activity drop; 1 previous attempt(s)
+L01405,CCC,alert,0.752,0.71-0.80,sharp activity drop
+L02484,CCC,alert,0.752,0.71-0.80,early score 30
+L00731,BBB,alert,0.752,0.73-0.77,inactive 16 days; sharp activity drop
+L00812,BBB,alert,0.752,0.72-0.78,missed a due assessment; no early score yet
+L04077,EEE,alert,0.752,0.72-0.78,inactive 18 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02699,CCC,alert,0.752,0.73-0.76,missed a due assessment; no early score yet
+L02957,DDD,alert,0.752,0.72-0.78,no early score yet; 1 previous attempt(s)
+L00921,BBB,alert,0.751,0.69-0.80,unusually low engagement
+L01687,CCC,alert,0.751,0.71-0.79,model risk only
+L03635,DDD,alert,0.751,0.73-0.77,no early score yet
+L02451,CCC,alert,0.751,0.73-0.76,missed a due assessment; no early score yet; sharp activity drop
+L02653,CCC,alert,0.751,0.70-0.80,model risk only
+L01905,CCC,alert,0.75,0.71-0.78,missed a due assessment; no early score yet
+L00470,BBB,alert,0.75,0.73-0.77,inactive 16 days; sharp activity drop
+L02651,CCC,alert,0.75,0.73-0.76,missed a due assessment; no early score yet
+L01550,CCC,alert,0.75,0.72-0.76,missed a due assessment; no early score yet
+L00423,BBB,alert,0.75,0.74-0.77,sharp activity drop
+L05576,FFF,alert,0.749,0.74-0.80,sharp activity drop
+L01520,CCC,alert,0.749,0.72-0.77,missed a due assessment; no early score yet
+L03796,DDD,alert,0.749,0.73-0.77,no early score yet; 1 previous attempt(s)
+L01521,CCC,alert,0.749,0.69-0.79,model risk only
+L02158,CCC,alert,0.749,0.70-0.78,model risk only
+L04851,FFF,alert,0.749,0.72-0.78,no early score yet; sharp activity drop
+L00005,BBB,alert,0.748,0.73-0.78,1 previous attempt(s)
+L03430,DDD,alert,0.748,0.73-0.77,no early score yet
+L02409,CCC,alert,0.748,0.70-0.79,model risk only
+L05310,FFF,alert,0.748,0.74-0.78,no early score yet
+L02521,CCC,alert,0.748,0.73-0.77,missed a due assessment; no early score yet
+L05317,FFF,alert,0.747,0.73-0.77,no early score yet
+L02684,CCC,alert,0.747,0.70-0.78,model risk only
+L00946,BBB,alert,0.747,0.73-0.76,missed a due assessment; no early score yet; sharp activity drop
+L00675,BBB,alert,0.747,0.74-0.76,missed a due assessment; no early score yet
+L04547,FFF,alert,0.747,0.74-0.78,no early score yet; 1 previous attempt(s)
+L00583,BBB,alert,0.747,0.71-0.86,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03715,DDD,alert,0.747,0.73-0.77,no early score yet; 1 previous attempt(s)
+L01480,CCC,alert,0.746,0.69-0.78,model risk only
+L01907,CCC,alert,0.746,0.69-0.78,sharp activity drop
+L02894,DDD,alert,0.746,0.73-0.78,no early score yet; 2 previous attempt(s)
+L04715,FFF,alert,0.746,0.74-0.77,no early score yet
+L04889,FFF,alert,0.746,0.73-0.78,no early score yet; 1 previous attempt(s)
+L01542,CCC,alert,0.746,0.73-0.76,missed a due assessment; no early score yet; sharp activity drop
+L04756,FFF,alert,0.746,0.74-0.77,no early score yet
+L04792,FFF,alert,0.746,0.73-0.79,no early score yet; 2 previous attempt(s)
+L03030,DDD,alert,0.746,0.73-0.77,no early score yet
+L02044,CCC,alert,0.745,0.72-0.76,missed a due assessment; no early score yet
+L03274,DDD,alert,0.745,0.72-0.79,1 previous attempt(s)
+L04749,FFF,alert,0.745,0.74-0.79,no early score yet; 2 previous attempt(s)
+L03935,EEE,alert,0.745,0.71-0.78,inactive 16 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L04943,FFF,alert,0.745,0.73-0.78,no early score yet; 1 previous attempt(s)
+L02363,CCC,alert,0.745,0.70-0.77,missed a due assessment; no early score yet
+L03655,DDD,alert,0.745,0.71-0.77,no early score yet
+L01049,BBB,alert,0.743,0.72-0.77,inactive 25 days; sharp activity drop
+L03280,DDD,alert,0.743,0.71-0.78,no early score yet; 1 previous attempt(s)
+L00885,BBB,alert,0.743,0.71-0.77,unusually low engagement
+L03235,DDD,alert,0.743,0.73-0.76,no early score yet; 1 previous attempt(s)
+L04976,FFF,alert,0.743,0.73-0.78,no early score yet; 1 previous attempt(s)
+L02295,CCC,alert,0.743,0.72-0.76,missed a due assessment; no early score yet
+L01263,BBB,alert,0.742,0.73-0.76,missed a due assessment; no early score yet
+L04891,FFF,alert,0.742,0.72-0.78,no early score yet; 1 previous attempt(s)
+L01853,CCC,alert,0.742,0.69-0.78,model risk only
+L01881,CCC,alert,0.742,0.73-0.76,missed a due assessment; no early score yet
+L04926,FFF,alert,0.742,0.73-0.79,no early score yet; 1 previous attempt(s)
+L05420,FFF,alert,0.742,0.74-0.77,no early score yet
+L05498,FFF,alert,0.742,0.74-0.77,no early score yet
+L03671,DDD,alert,0.742,0.73-0.78,no early score yet; 1 previous attempt(s)
+L00390,BBB,alert,0.742,0.73-0.77,missed a due assessment; no early score yet
+L05488,FFF,alert,0.742,0.73-0.77,no early score yet
+L03067,DDD,alert,0.741,0.71-0.76,no early score yet
+L05139,FFF,alert,0.741,0.73-0.77,no early score yet
+L01645,CCC,alert,0.741,0.68-0.77,model risk only
+L01443,CCC,alert,0.741,0.71-0.76,missed a due assessment; no early score yet
+L01467,CCC,alert,0.74,0.68-0.78,model risk only
+L05605,FFF,alert,0.74,0.73-0.77,no early score yet
+L02615,CCC,alert,0.74,0.68-0.79,model risk only
+L03041,DDD,alert,0.74,0.73-0.76,no early score yet; 1 previous attempt(s)
+L03300,DDD,alert,0.74,0.72-0.77,no early score yet
+L03568,DDD,alert,0.74,0.71-0.77,no early score yet
+L05563,FFF,alert,0.74,0.72-0.78,no early score yet
+L01742,CCC,alert,0.74,0.69-0.77,model risk only
+L02415,CCC,alert,0.739,0.69-0.77,model risk only
+L01940,CCC,alert,0.739,0.71-0.76,missed a due assessment; no early score yet
+L05620,FFF,alert,0.739,0.72-0.77,no early score yet
+L04973,FFF,alert,0.739,0.72-0.77,no early score yet
+L01933,CCC,alert,0.739,0.69-0.77,model risk only
+L05667,FFF,alert,0.738,0.71-0.78,no early score yet; 1 previous attempt(s)
+L03824,EEE,alert,0.738,0.70-0.77,inactive 29 days; no early score yet; unusually low engagement
+L01008,BBB,alert,0.738,0.72-0.76,sharp activity drop
+L02872,DDD,alert,0.738,0.72-0.78,early score 32
+L00681,BBB,alert,0.738,0.72-0.76,sharp activity drop
+L04705,FFF,alert,0.738,0.71-0.79,no early score yet
+L05322,FFF,alert,0.738,0.71-0.77,no early score yet
+L01614,CCC,alert,0.738,0.69-0.77,model risk only
+L01957,CCC,alert,0.738,0.67-0.78,early score 30
+L02865,DDD,alert,0.738,0.73-0.76,no early score yet; 2 previous attempt(s)
+L03016,DDD,alert,0.737,0.72-0.76,no early score yet
+L03011,DDD,alert,0.737,0.73-0.77,no early score yet; 2 previous attempt(s)
+L01611,CCC,alert,0.737,0.68-0.78,model risk only
+L03793,DDD,alert,0.736,0.72-0.74,no early score yet
+L04823,FFF,alert,0.736,0.71-0.77,no early score yet
+L03253,DDD,alert,0.736,0.72-0.76,no early score yet
+L03412,DDD,alert,0.736,0.72-0.76,no early score yet
+L01390,CCC,alert,0.736,0.69-0.77,model risk only
+L03083,DDD,alert,0.736,0.72-0.76,no early score yet
+L04419,FFF,alert,0.736,0.72-0.77,no early score yet; 1 previous attempt(s)
+L03096,DDD,alert,0.735,0.72-0.76,no early score yet; 1 previous attempt(s)
+L04412,FFF,alert,0.735,0.71-0.76,no early score yet; sharp activity drop
+L00003,BBB,alert,0.735,0.68-0.78,inactive 29 days; unusually low engagement
+L01632,CCC,alert,0.735,0.69-0.77,model risk only
+L03398,DDD,alert,0.734,0.71-0.76,no early score yet; sharp activity drop
+L02981,DDD,alert,0.734,0.72-0.77,no early score yet; 1 previous attempt(s)
+L02884,DDD,alert,0.734,0.72-0.75,no early score yet; 1 previous attempt(s)
+L01489,CCC,alert,0.734,0.67-0.77,sharp activity drop
+L00639,BBB,alert,0.734,0.72-0.75,inactive 17 days; sharp activity drop
+L01787,CCC,alert,0.734,0.71-0.76,missed a due assessment; no early score yet
+L02993,DDD,alert,0.734,0.72-0.76,no early score yet; 1 previous attempt(s)
+L01535,CCC,alert,0.733,0.71-0.75,missed a due assessment; no early score yet
+L04533,FFF,alert,0.733,0.73-0.76,no early score yet
+L01311,CCC,alert,0.733,0.71-0.75,missed a due assessment; no early score yet
+L01648,CCC,alert,0.733,0.68-0.77,model risk only
+L04156,EEE,alert,0.732,0.69-0.76,inactive 25 days; no early score yet; unusually low engagement; sharp activity drop
+L05528,FFF,alert,0.732,0.71-0.77,no early score yet
+L01740,CCC,alert,0.732,0.68-0.76,inactive 14 days; sharp activity drop
+L03216,DDD,alert,0.732,0.71-0.76,no early score yet
+L02046,CCC,alert,0.732,0.66-0.77,model risk only
+L04578,FFF,alert,0.731,0.72-0.78,no early score yet; 2 previous attempt(s)
+L02292,CCC,alert,0.731,0.69-0.75,missed a due assessment; no early score yet
+L01355,CCC,alert,0.731,0.71-0.75,missed a due assessment; no early score yet
+L01087,BBB,alert,0.731,0.71-0.76,missed a due assessment; no early score yet
+L01212,BBB,alert,0.731,0.71-0.76,missed a due assessment; no early score yet; sharp activity drop; 1 previous attempt(s)
+L00656,BBB,alert,0.73,0.71-0.76,inactive 15 days; missed a due assessment; no early score yet; sharp activity drop
+L05254,FFF,alert,0.73,0.72-0.76,no early score yet
+L02972,DDD,alert,0.73,0.70-0.76,2 previous attempt(s)
+L01829,CCC,alert,0.73,0.72-0.74,missed a due assessment; no early score yet
+L05263,FFF,alert,0.73,0.71-0.76,no early score yet
+L05189,FFF,alert,0.73,0.71-0.76,no early score yet
+L00490,BBB,alert,0.729,0.68-0.77,model risk only
+L00522,BBB,alert,0.729,0.71-0.76,unusually low engagement; 1 previous attempt(s)
+L04807,FFF,alert,0.729,0.71-0.77,no early score yet; 1 previous attempt(s)
+L02591,CCC,alert,0.729,0.69-0.77,model risk only
+L01195,BBB,alert,0.729,0.72-0.76,missed a due assessment; no early score yet; 2 previous attempt(s)
+L01539,CCC,alert,0.729,0.67-0.77,model risk only
+L02120,CCC,alert,0.728,0.69-0.75,missed a due assessment; no early score yet
+L01296,CCC,alert,0.728,0.69-0.78,model risk only
+L01297,CCC,alert,0.728,0.68-0.77,model risk only
+L05614,FFF,alert,0.728,0.71-0.76,no early score yet
+L01418,CCC,alert,0.728,0.70-0.75,missed a due assessment; no early score yet
+L03295,DDD,alert,0.727,0.71-0.75,no early score yet
+L03125,DDD,alert,0.727,0.70-0.75,no early score yet; 1 previous attempt(s)
+L02951,DDD,alert,0.727,0.71-0.75,no early score yet; 1 previous attempt(s)
+L02342,CCC,alert,0.727,0.71-0.74,missed a due assessment; no early score yet
+L01729,CCC,alert,0.727,0.68-0.77,model risk only
+L00228,BBB,alert,0.726,0.68-0.80,unusually low engagement
+L03202,DDD,alert,0.726,0.71-0.75,no early score yet; 1 previous attempt(s)
+L04420,FFF,alert,0.726,0.71-0.76,no early score yet
+L02003,CCC,alert,0.726,0.69-0.76,missed a due assessment; no early score yet
+L05567,FFF,alert,0.726,0.70-0.76,no early score yet
+L03799,DDD,alert,0.726,0.71-0.75,no early score yet; 1 previous attempt(s)
+L00467,BBB,alert,0.726,0.68-0.79,sharp activity drop
+L02704,CCC,alert,0.725,0.66-0.77,model risk only
+L03369,DDD,alert,0.725,0.70-0.74,no early score yet
+L02489,CCC,alert,0.725,0.68-0.76,early score 30
+L05629,FFF,alert,0.725,0.71-0.78,no early score yet; 2 previous attempt(s)
+L01469,CCC,alert,0.724,0.68-0.77,model risk only
+L04750,FFF,alert,0.724,0.71-0.76,no early score yet; 1 previous attempt(s)
+L04464,FFF,alert,0.724,0.70-0.79,no early score yet; 4 previous attempt(s)
+L03072,DDD,alert,0.724,0.71-0.74,no early score yet; 1 previous attempt(s)
+L04572,FFF,alert,0.724,0.69-0.78,no early score yet; 3 previous attempt(s)
+L02474,CCC,alert,0.724,0.67-0.76,early score 30
+L04747,FFF,alert,0.723,0.70-0.78,no early score yet; 2 previous attempt(s)
+L04767,FFF,alert,0.723,0.70-0.76,no early score yet; 1 previous attempt(s)
+L04571,FFF,alert,0.723,0.71-0.76,no early score yet; 1 previous attempt(s)
+L01945,CCC,alert,0.723,0.67-0.77,model risk only
+L02017,CCC,alert,0.723,0.71-0.74,missed a due assessment; no early score yet
+L02380,CCC,alert,0.722,0.67-0.76,early score 20
+L01064,BBB,alert,0.722,0.69-0.75,inactive 18 days; unusually low engagement
+L03060,DDD,alert,0.722,0.70-0.76,no early score yet; 2 previous attempt(s)
+L03048,DDD,alert,0.722,0.70-0.75,no early score yet; sharp activity drop
+L04776,FFF,alert,0.722,0.71-0.76,no early score yet; 1 previous attempt(s)
+L02718,CCC,alert,0.722,0.67-0.76,model risk only
+L01384,CCC,alert,0.721,0.68-0.77,model risk only
+L04078,EEE,alert,0.721,0.68-0.76,inactive 18 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L02061,CCC,alert,0.721,0.66-0.76,model risk only
+L02024,CCC,alert,0.721,0.66-0.77,model risk only
+L02480,CCC,alert,0.721,0.66-0.77,model risk only
+L03770,DDD,alert,0.721,0.70-0.74,no early score yet; 1 previous attempt(s)
+L01139,BBB,alert,0.721,0.70-0.74,missed a due assessment; no early score yet
+L04621,FFF,alert,0.721,0.71-0.75,no early score yet
+L04942,FFF,alert,0.721,0.70-0.77,no early score yet; 1 previous attempt(s)
+L04857,FFF,alert,0.721,0.71-0.75,no early score yet
+L02986,DDD,alert,0.72,0.70-0.75,no early score yet; sharp activity drop; 1 previous attempt(s)
+L04427,FFF,alert,0.72,0.71-0.75,no early score yet
+L04440,FFF,alert,0.72,0.70-0.75,no early score yet
+L01702,CCC,alert,0.72,0.64-0.77,model risk only
+L04904,FFF,alert,0.72,0.70-0.76,no early score yet; 1 previous attempt(s)
+L01414,CCC,alert,0.72,0.69-0.74,missed a due assessment; no early score yet
+L05136,FFF,alert,0.72,0.70-0.75,no early score yet
+L02332,CCC,alert,0.72,0.67-0.77,model risk only
+L02183,CCC,alert,0.72,0.69-0.73,missed a due assessment; no early score yet
+L04937,FFF,alert,0.719,0.70-0.76,no early score yet; 1 previous attempt(s)
+L03961,EEE,alert,0.719,0.68-0.75,inactive 21 days; no early score yet; sharp activity drop
+L01706,CCC,alert,0.719,0.68-0.76,model risk only
+L03005,DDD,alert,0.719,0.71-0.75,no early score yet; 1 previous attempt(s)
+L00754,BBB,alert,0.719,0.69-0.75,unusually low engagement
+L03149,DDD,alert,0.719,0.70-0.74,no early score yet; 1 previous attempt(s)
+L02547,CCC,alert,0.719,0.66-0.76,model risk only
+L04536,FFF,alert,0.719,0.71-0.77,no early score yet; 2 previous attempt(s)
+L05628,FFF,alert,0.719,0.70-0.75,no early score yet; sharp activity drop
+L01191,BBB,alert,0.719,0.69-0.75,missed a due assessment; no early score yet; 1 previous attempt(s)
+L02121,CCC,alert,0.718,0.69-0.74,missed a due assessment; no early score yet
+L02756,CCC,alert,0.718,0.65-0.75,model risk only
+L04743,FFF,alert,0.718,0.71-0.75,no early score yet
+L00316,BBB,alert,0.718,0.70-0.75,unusually low engagement; 1 previous attempt(s)
+L04887,FFF,alert,0.718,0.69-0.76,no early score yet; sharp activity drop; 1 previous attempt(s)
+L02823,DDD,alert,0.718,0.69-0.74,no early score yet
+L02174,CCC,alert,0.717,0.65-0.76,sharp activity drop
+L02087,CCC,alert,0.717,0.67-0.77,early score 30
+L00187,BBB,alert,0.717,0.69-0.77,missed a due assessment; no early score yet; sharp activity drop; 2 previous attempt(s)
+L02329,CCC,alert,0.717,0.66-0.75,model risk only
+L03255,DDD,alert,0.717,0.69-0.75,1 previous attempt(s)
+L02127,CCC,alert,0.717,0.67-0.76,model risk only
+L02941,DDD,alert,0.717,0.70-0.74,no early score yet; 1 previous attempt(s)
+L05323,FFF,alert,0.717,0.70-0.75,no early score yet
+L01572,CCC,alert,0.717,0.66-0.76,model risk only
+L03462,DDD,alert,0.717,0.70-0.74,no early score yet
+L03013,DDD,alert,0.717,0.69-0.73,no early score yet; 1 previous attempt(s)
+L02612,CCC,alert,0.716,0.64-0.76,model risk only
+L00262,BBB,alert,0.716,0.70-0.73,missed a due assessment; no early score yet
+L03091,DDD,alert,0.716,0.70-0.74,no early score yet; 1 previous attempt(s)
+L02692,CCC,alert,0.716,0.68-0.74,missed a due assessment; no early score yet
+L04628,FFF,alert,0.716,0.69-0.76,no early score yet
+L02191,CCC,alert,0.716,0.66-0.74,model risk only
+L05581,FFF,alert,0.716,0.70-0.75,no early score yet
+L00529,BBB,alert,0.716,0.68-0.74,inactive 29 days; unusually low engagement
+L03714,DDD,alert,0.716,0.70-0.74,no early score yet; 1 previous attempt(s)
+L02607,CCC,alert,0.715,0.66-0.76,model risk only
+L02538,CCC,alert,0.715,0.69-0.73,missed a due assessment; no early score yet
+L02806,DDD,alert,0.715,0.69-0.75,no early score yet; 1 previous attempt(s)
+L02303,CCC,alert,0.714,0.65-0.74,model risk only
+L02515,CCC,alert,0.714,0.67-0.75,model risk only
+L00099,BBB,alert,0.714,0.68-0.73,missed a due assessment; no early score yet
+L05500,FFF,alert,0.713,0.69-0.74,no early score yet
+L04703,FFF,alert,0.713,0.70-0.76,no early score yet; 2 previous attempt(s)
+L02695,CCC,alert,0.713,0.64-0.76,sharp activity drop
+L00998,BBB,alert,0.713,0.69-0.74,missed a due assessment; no early score yet
+L00202,BBB,alert,0.713,0.69-0.74,inactive 17 days; unusually low engagement
+L01692,CCC,alert,0.713,0.70-0.73,missed a due assessment; no early score yet
+L00212,BBB,alert,0.713,0.70-0.73,sharp activity drop
+L04539,FFF,alert,0.713,0.70-0.75,no early score yet; 1 previous attempt(s)
+L05209,FFF,alert,0.713,0.70-0.74,no early score yet
+L04916,FFF,alert,0.712,0.69-0.76,no early score yet; 1 previous attempt(s)
+L01658,CCC,alert,0.712,0.69-0.73,missed a due assessment; no early score yet
+L05691,FFF,alert,0.712,0.69-0.74,no early score yet
+L03559,DDD,alert,0.712,0.69-0.73,no early score yet
+L01014,BBB,alert,0.711,0.69-0.74,missed a due assessment; no early score yet
+L04662,FFF,alert,0.711,0.70-0.74,no early score yet
+L00349,BBB,alert,0.711,0.69-0.73,model risk only
+L02902,DDD,alert,0.711,0.69-0.74,no early score yet
+L00770,BBB,alert,0.711,0.69-0.73,inactive 18 days; sharp activity drop
+L04599,FFF,alert,0.711,0.69-0.74,no early score yet
+L00510,BBB,alert,0.711,0.68-0.73,inactive 16 days; sharp activity drop
+L05651,FFF,alert,0.711,0.70-0.76,no early score yet; 2 previous attempt(s)
+L01657,CCC,alert,0.711,0.69-0.72,missed a due assessment; no early score yet
+L05551,FFF,alert,0.711,0.70-0.74,no early score yet
+L01781,CCC,alert,0.711,0.68-0.73,missed a due assessment; no early score yet
+L01522,CCC,alert,0.71,0.65-0.76,model risk only
+L02169,CCC,alert,0.71,0.68-0.72,missed a due assessment; no early score yet
+L01530,CCC,alert,0.71,0.66-0.76,model risk only
+L04653,FFF,alert,0.71,0.70-0.75,no early score yet; 1 previous attempt(s)
+L03614,DDD,alert,0.71,0.70-0.73,no early score yet
+L04603,FFF,alert,0.709,0.69-0.75,no early score yet
+L01906,CCC,alert,0.709,0.67-0.74,model risk only
+L02945,DDD,alert,0.709,0.69-0.72,no early score yet
+L02858,DDD,alert,0.709,0.69-0.73,no early score yet; sharp activity drop; 1 previous attempt(s)
+L01416,CCC,alert,0.709,0.69-0.72,missed a due assessment; no early score yet
+L03105,DDD,alert,0.709,0.69-0.74,no early score yet; sharp activity drop
+L01677,CCC,alert,0.709,0.67-0.73,missed a due assessment; no early score yet
+L04698,FFF,alert,0.709,0.69-0.74,no early score yet
+L02996,DDD,alert,0.709,0.69-0.74,no early score yet; sharp activity drop; 2 previous attempt(s)
+L03035,DDD,alert,0.709,0.69-0.73,no early score yet
+L03075,DDD,alert,0.708,0.69-0.73,no early score yet
+L02258,CCC,alert,0.708,0.69-0.73,missed a due assessment; no early score yet
+L05346,FFF,alert,0.708,0.68-0.75,no early score yet
+L01883,CCC,alert,0.708,0.66-0.74,model risk only
+L03528,DDD,alert,0.708,0.69-0.74,no early score yet
+L02720,CCC,alert,0.708,0.65-0.75,sharp activity drop
+L02789,DDD,alert,0.708,0.68-0.73,no early score yet
+L02148,CCC,alert,0.708,0.67-0.72,missed a due assessment; no early score yet
+L00481,BBB,alert,0.708,0.68-0.73,missed a due assessment; no early score yet; 1 previous attempt(s)
+L03513,DDD,alert,0.708,0.69-0.73,no early score yet
+L02622,CCC,alert,0.708,0.65-0.75,model risk only
+L01460,CCC,alert,0.707,0.64-0.76,sharp activity drop
+L00028,BBB,alert,0.707,0.70-0.74,1 previous attempt(s)
+L04919,FFF,alert,0.707,0.69-0.73,no early score yet
+L05546,FFF,alert,0.707,0.69-0.74,no early score yet
+L00430,BBB,alert,0.707,0.68-0.73,1 previous attempt(s)
+L00334,BBB,alert,0.707,0.66-0.74,inactive 17 days; sharp activity drop; 1 previous attempt(s)
+L00705,BBB,alert,0.707,0.69-0.73,sharp activity drop
+L01778,CCC,alert,0.706,0.65-0.76,early score 30
+L03510,DDD,alert,0.706,0.69-0.73,no early score yet
+L05387,FFF,alert,0.706,0.68-0.73,no early score yet
+L01581,CCC,alert,0.706,0.67-0.76,model risk only
+L04164,EEE,alert,0.705,0.68-0.74,inactive 19 days; no early score yet; unusually low engagement; sharp activity drop
+L03153,DDD,alert,0.705,0.69-0.72,no early score yet
+L04072,EEE,alert,0.705,0.67-0.76,inactive 24 days; no early score yet; sharp activity drop
+L00692,BBB,alert,0.705,0.67-0.73,missed a due assessment; no early score yet
+L00699,BBB,alert,0.705,0.69-0.73,missed a due assessment; no early score yet
+L02677,CCC,alert,0.705,0.68-0.73,missed a due assessment; no early score yet; sharp activity drop
+L00395,BBB,alert,0.705,0.67-0.74,inactive 29 days; unusually low engagement
+L02909,DDD,alert,0.705,0.70-0.74,no early score yet; 2 previous attempt(s)
+L03081,DDD,alert,0.705,0.69-0.72,no early score yet; 1 previous attempt(s)
+L05621,FFF,alert,0.704,0.69-0.74,no early score yet
+L04430,FFF,alert,0.704,0.69-0.74,no early score yet
+L02995,DDD,alert,0.704,0.68-0.73,no early score yet
+L03250,DDD,alert,0.704,0.68-0.73,no early score yet
+L02234,CCC,alert,0.704,0.66-0.72,missed a due assessment; no early score yet
+L04802,FFF,alert,0.703,0.68-0.75,no early score yet; 2 previous attempt(s)
+L02125,CCC,alert,0.703,0.65-0.75,model risk only
+L04444,FFF,alert,0.703,0.68-0.75,no early score yet; 1 previous attempt(s)
+L03696,DDD,alert,0.703,0.68-0.72,no early score yet
+L00709,BBB,alert,0.703,0.68-0.73,unusually low engagement
+L03228,DDD,alert,0.703,0.68-0.74,no early score yet; 1 previous attempt(s)
+L05515,FFF,alert,0.703,0.69-0.74,no early score yet
+L05408,FFF,alert,0.702,0.69-0.73,no early score yet
+L02123,CCC,alert,0.702,0.65-0.75,model risk only
+L02253,CCC,alert,0.702,0.68-0.71,missed a due assessment; no early score yet
+L05271,FFF,alert,0.701,0.68-0.74,no early score yet
+L02853,DDD,alert,0.701,0.68-0.73,no early score yet; 2 previous attempt(s)
+L05697,FFF,alert,0.701,0.69-0.73,no early score yet
+L04469,FFF,alert,0.701,0.68-0.74,no early score yet
+L01674,CCC,alert,0.701,0.64-0.74,model risk only
+L01951,CCC,alert,0.701,0.64-0.74,model risk only
+L02128,CCC,alert,0.701,0.64-0.74,model risk only
+L02963,DDD,alert,0.7,0.68-0.72,no early score yet; 1 previous attempt(s)
+L01615,CCC,alert,0.7,0.67-0.72,missed a due assessment; no early score yet
+L04803,FFF,alert,0.7,0.68-0.74,no early score yet; 1 previous attempt(s)
+L02696,CCC,alert,0.7,0.66-0.73,model risk only
+L05369,FFF,alert,0.7,0.69-0.73,no early score yet
+L02717,CCC,alert,0.7,0.66-0.73,missed a due assessment; no early score yet
+L02868,DDD,alert,0.7,0.68-0.72,no early score yet; 1 previous attempt(s)
+L01501,CCC,alert,0.7,0.68-0.72,missed a due assessment; no early score yet
+L02338,CCC,alert,0.7,0.62-0.75,model risk only
+L05172,FFF,alert,0.7,0.69-0.73,no early score yet
+L04958,FFF,alert,0.699,0.69-0.73,no early score yet
+L00869,BBB,alert,0.699,0.64-0.74,inactive 16 days; sharp activity drop
+L04518,FFF,alert,0.699,0.68-0.73,no early score yet
+L02396,CCC,alert,0.699,0.67-0.72,missed a due assessment; no early score yet
+L02689,CCC,alert,0.699,0.66-0.72,missed a due assessment; no early score yet
+L03666,DDD,alert,0.699,0.68-0.72,no early score yet
+L03681,DDD,alert,0.699,0.68-0.74,no early score yet; sharp activity drop; 2 previous attempt(s)
+L02043,CCC,alert,0.699,0.68-0.71,missed a due assessment; no early score yet
+L02482,CCC,alert,0.698,0.64-0.74,model risk only
+L04999,FFF,alert,0.698,0.66-0.74,no early score yet; 1 previous attempt(s)
+L00561,BBB,alert,0.698,0.66-0.74,1 previous attempt(s)
+L02011,CCC,alert,0.698,0.67-0.73,missed a due assessment; no early score yet
+L03740,DDD,alert,0.698,0.68-0.72,no early score yet; 1 previous attempt(s)
+L03779,DDD,alert,0.697,0.68-0.72,no early score yet
+L03157,DDD,alert,0.697,0.67-0.73,no early score yet; 1 previous attempt(s)
+L02773,CCC,alert,0.697,0.64-0.75,model risk only
+L00226,BBB,alert,0.697,0.65-0.76,missed a due assessment; no early score yet
+L01427,CCC,alert,0.697,0.63-0.73,model risk only
+L05447,FFF,alert,0.697,0.69-0.72,no early score yet
+L02073,CCC,alert,0.697,0.65-0.72,missed a due assessment; no early score yet
+L02101,CCC,alert,0.696,0.67-0.72,missed a due assessment; no early score yet
+L05702,FFF,alert,0.696,0.67-0.72,no early score yet
+L05166,FFF,alert,0.696,0.68-0.73,no early score yet
+L03262,DDD,alert,0.696,0.67-0.72,no early score yet
+L05079,FFF,alert,0.695,0.68-0.72,no early score yet
+L02433,CCC,alert,0.695,0.64-0.73,model risk only
+L04895,FFF,alert,0.695,0.69-0.72,no early score yet; 1 previous attempt(s)
+L04994,FFF,alert,0.695,0.68-0.73,no early score yet; 1 previous attempt(s)
+L00580,BBB,alert,0.694,0.66-0.72,inactive 16 days; sharp activity drop; 1 previous attempt(s)
+L03927,EEE,alert,0.694,0.66-0.73,inactive 24 days; no early score yet; unusually low engagement; sharp activity drop
+L03609,DDD,alert,0.693,0.68-0.71,no early score yet
+L04623,FFF,alert,0.693,0.68-0.74,no early score yet; 2 previous attempt(s)
+L00073,BBB,alert,0.693,0.63-0.75,model risk only
+L03312,DDD,alert,0.693,0.67-0.72,no early score yet
+L05071,FFF,alert,0.693,0.66-0.73,no early score yet
+L02405,CCC,alert,0.693,0.65-0.73,model risk only
+L02476,CCC,alert,0.692,0.62-0.74,model risk only
+L01763,CCC,alert,0.692,0.65-0.73,model risk only
+L01035,BBB,alert,0.692,0.66-0.72,inactive 16 days; unusually low engagement
+L03052,DDD,alert,0.692,0.67-0.72,no early score yet
+L05589,FFF,alert,0.692,0.68-0.72,no early score yet
+L01494,CCC,alert,0.692,0.64-0.73,model risk only
+L04678,FFF,alert,0.692,0.66-0.75,2 previous attempt(s)
+L04515,FFF,alert,0.691,0.67-0.73,no early score yet
+L03433,DDD,alert,0.691,0.67-0.71,no early score yet; sharp activity drop
+L03021,DDD,alert,0.691,0.67-0.71,no early score yet; 1 previous attempt(s)
+L05427,FFF,alert,0.691,0.67-0.72,no early score yet
+L03281,DDD,alert,0.69,0.67-0.72,no early score yet
+L00126,BBB,alert,0.69,0.67-0.72,missed a due assessment; no early score yet; 1 previous attempt(s)
+L02389,CCC,alert,0.69,0.65-0.71,missed a due assessment; no early score yet
+L00756,BBB,alert,0.69,0.67-0.72,model risk only
+L04634,FFF,alert,0.69,0.67-0.72,no early score yet
+L01327,CCC,alert,0.69,0.65-0.71,missed a due assessment; no early score yet
+L00137,BBB,alert,0.69,0.67-0.72,inactive 16 days; sharp activity drop; 1 previous attempt(s)
+L05560,FFF,alert,0.69,0.67-0.72,no early score yet
+L05431,FFF,alert,0.689,0.66-0.72,no early score yet
+L01072,BBB,alert,0.689,0.67-0.71,inactive 16 days; sharp activity drop
+L05000,FFF,alert,0.689,0.67-0.73,no early score yet
+L02365,CCC,alert,0.689,0.64-0.73,model risk only
+L05642,FFF,alert,0.689,0.66-0.72,no early score yet
+L05062,FFF,alert,0.689,0.68-0.72,no early score yet
+L05007,FFF,alert,0.689,0.66-0.72,no early score yet; sharp activity drop
+L04979,FFF,alert,0.689,0.68-0.72,no early score yet
+L04501,FFF,alert,0.689,0.67-0.72,no early score yet
+L01429,CCC,alert,0.689,0.62-0.73,sharp activity drop
+L02604,CCC,alert,0.689,0.64-0.73,model risk only
+L03070,DDD,alert,0.688,0.67-0.70,no early score yet
+L03032,DDD,alert,0.688,0.67-0.73,no early score yet; 1 previous attempt(s)
+L01693,CCC,alert,0.688,0.64-0.73,model risk only
+L05326,FFF,alert,0.688,0.68-0.72,no early score yet
+L05111,FFF,alert,0.688,0.66-0.73,inactive 14 days; no early score yet; sharp activity drop
+L02155,CCC,alert,0.688,0.65-0.71,missed a due assessment; no early score yet
+L04111,EEE,alert,0.688,0.65-0.72,inactive 27 days; no early score yet; sharp activity drop
+L02895,DDD,alert,0.687,0.67-0.71,no early score yet
+L00195,BBB,alert,0.687,0.66-0.71,inactive 21 days; unusually low engagement
+L01466,CCC,alert,0.687,0.63-0.73,model risk only
+L05366,FFF,alert,0.687,0.67-0.73,no early score yet
+L00971,BBB,alert,0.687,0.63-0.72,model risk only
+L01107,BBB,alert,0.687,0.67-0.71,missed a due assessment; no early score yet
+L00296,BBB,alert,0.687,0.66-0.71,model risk only
+L01396,CCC,alert,0.687,0.62-0.74,early score 30
+L03735,DDD,alert,0.687,0.67-0.71,no early score yet
+L05304,FFF,alert,0.687,0.66-0.72,no early score yet
+L02997,DDD,alert,0.686,0.67-0.72,no early score yet; 1 previous attempt(s)
+L03524,DDD,alert,0.686,0.67-0.70,no early score yet
+L03278,DDD,alert,0.686,0.67-0.71,no early score yet
+L04826,FFF,alert,0.686,0.67-0.72,no early score yet
+L04842,FFF,alert,0.686,0.67-0.71,no early score yet; 1 previous attempt(s)
+L03102,DDD,alert,0.686,0.67-0.70,no early score yet; 1 previous attempt(s)
+L05476,FFF,alert,0.685,0.66-0.73,no early score yet
+L05656,FFF,alert,0.685,0.67-0.71,no early score yet
+L05241,FFF,alert,0.685,0.67-0.72,no early score yet; sharp activity drop
+L04467,FFF,alert,0.685,0.67-0.72,no early score yet; sharp activity drop
+L03456,DDD,alert,0.685,0.66-0.71,no early score yet
+L01889,CCC,alert,0.685,0.63-0.73,early score 30
+L03621,DDD,alert,0.684,0.67-0.71,no early score yet
+L04681,FFF,alert,0.684,0.66-0.74,no early score yet; 1 previous attempt(s)
+L05367,FFF,alert,0.684,0.66-0.72,no early score yet
+L00198,BBB,alert,0.684,0.65-0.74,missed a due assessment; no early score yet; 2 previous attempt(s)
+L03729,DDD,alert,0.684,0.67-0.70,no early score yet
+L00426,BBB,alert,0.684,0.66-0.72,unusually low engagement; 1 previous attempt(s)
+L01649,CCC,alert,0.684,0.62-0.72,model risk only
+L03500,DDD,alert,0.684,0.67-0.71,no early score yet
+L01111,BBB,alert,0.684,0.65-0.72,unusually low engagement
+L00276,BBB,alert,0.684,0.66-0.72,inactive 14 days; sharp activity drop; 1 previous attempt(s)
+L03494,DDD,alert,0.684,0.66-0.71,no early score yet
+L03175,DDD,alert,0.684,0.66-0.70,no early score yet; sharp activity drop
+L00726,BBB,alert,0.683,0.65-0.70,inactive 26 days; unusually low engagement
+L03217,DDD,alert,0.683,0.65-0.70,no early score yet; 1 previous attempt(s)
+L00032,BBB,alert,0.683,0.67-0.71,model risk only
+L05260,FFF,alert,0.683,0.67-0.71,no early score yet
+L00640,BBB,alert,0.683,0.65-0.70,inactive 15 days; unusually low engagement
+L02463,CCC,alert,0.683,0.66-0.69,missed a due assessment; no early score yet; sharp activity drop
+L03642,DDD,alert,0.683,0.66-0.71,no early score yet
+L05025,FFF,alert,0.683,0.67-0.72,no early score yet
+L03722,DDD,alert,0.682,0.67-0.71,no early score yet; 2 previous attempt(s)
+L04816,FFF,alert,0.682,0.65-0.72,no early score yet; sharp activity drop
+L05608,FFF,alert,0.682,0.66-0.71,no early score yet
+L02575,CCC,alert,0.682,0.63-0.72,model risk only
+L02954,DDD,alert,0.682,0.66-0.71,no early score yet
+L02600,CCC,alert,0.682,0.61-0.73,model risk only
+L05583,FFF,alert,0.682,0.66-0.72,no early score yet
+L00051,BBB,alert,0.681,0.66-0.71,model risk only
+L03589,DDD,alert,0.681,0.66-0.70,no early score yet
+L00723,BBB,alert,0.68,0.65-0.70,inactive 24 days; unusually low engagement; sharp activity drop
+L05969,GGG,alert,0.68,0.65-0.72,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05175,FFF,alert,0.68,0.67-0.71,no early score yet
+L04410,EEE,alert,0.68,0.62-0.72,inactive 28 days; no early score yet; sharp activity drop
+L03590,DDD,alert,0.68,0.66-0.70,no early score yet
+L03006,DDD,alert,0.68,0.67-0.73,no early score yet; 2 previous attempt(s)
+L04520,FFF,alert,0.68,0.66-0.71,no early score yet
+L02470,CCC,alert,0.68,0.62-0.72,model risk only
+L01595,CCC,alert,0.679,0.63-0.71,early score 30
+L00151,BBB,alert,0.679,0.66-0.70,model risk only
+L04527,FFF,alert,0.679,0.66-0.72,no early score yet; 1 previous attempt(s)
+L05392,FFF,alert,0.679,0.67-0.71,no early score yet
+L03391,DDD,alert,0.679,0.66-0.71,no early score yet
+L05282,FFF,alert,0.679,0.63-0.73,inactive 17 days; sharp activity drop
+L05687,FFF,alert,0.679,0.67-0.71,no early score yet
+L04390,EEE,alert,0.679,0.64-0.71,inactive 17 days; no early score yet; unusually low engagement; sharp activity drop
+L04577,FFF,alert,0.678,0.66-0.72,no early score yet; 2 previous attempt(s)
+L04712,FFF,alert,0.678,0.66-0.73,no early score yet; 1 previous attempt(s)
+L02075,CCC,alert,0.678,0.61-0.73,model risk only
+L03895,EEE,alert,0.678,0.63-0.72,inactive 23 days; no early score yet; sharp activity drop
+L02694,CCC,alert,0.678,0.65-0.69,missed a due assessment; no early score yet
+L01653,CCC,alert,0.678,0.63-0.71,model risk only
+L03428,DDD,alert,0.678,0.66-0.70,no early score yet
+L04461,FFF,alert,0.678,0.66-0.72,no early score yet
+L00944,BBB,alert,0.678,0.66-0.70,model risk only
+L05803,GGG,alert,0.677,0.65-0.72,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05802,GGG,alert,0.677,0.65-0.72,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02991,DDD,alert,0.677,0.66-0.70,no early score yet
+L02707,CCC,alert,0.677,0.61-0.72,model risk only
+L05616,FFF,alert,0.677,0.66-0.71,no early score yet
+L02393,CCC,alert,0.677,0.65-0.70,missed a due assessment; no early score yet
+L04424,FFF,alert,0.676,0.67-0.72,no early score yet; 1 previous attempt(s)
+L04997,FFF,alert,0.676,0.64-0.72,no early score yet; 1 previous attempt(s)
+L00710,BBB,alert,0.676,0.64-0.71,missed a due assessment; no early score yet
+L00729,BBB,alert,0.676,0.65-0.70,inactive 16 days; unusually low engagement; sharp activity drop
+L03837,EEE,alert,0.676,0.62-0.73,no early score yet; unusually low engagement
+L02392,CCC,alert,0.676,0.66-0.69,missed a due assessment; no early score yet
+L01915,CCC,alert,0.676,0.59-0.74,model risk only
+L05552,FFF,alert,0.676,0.66-0.72,no early score yet
+L02289,CCC,alert,0.675,0.61-0.72,model risk only
+L03704,DDD,alert,0.675,0.66-0.70,no early score yet; 1 previous attempt(s)
+L04479,FFF,alert,0.675,0.67-0.70,no early score yet
+L02911,DDD,alert,0.675,0.66-0.71,no early score yet
+L00383,BBB,alert,0.675,0.65-0.71,missed a due assessment; no early score yet; 2 previous attempt(s)
+L05377,FFF,alert,0.674,0.65-0.71,no early score yet; sharp activity drop
+L04739,FFF,alert,0.674,0.65-0.71,no early score yet
+L00751,BBB,alert,0.674,0.66-0.69,model risk only
+L03360,DDD,alert,0.674,0.66-0.70,no early score yet
+L02147,CCC,alert,0.674,0.61-0.72,model risk only
+L05143,FFF,alert,0.673,0.66-0.70,no early score yet
+L02056,CCC,alert,0.673,0.61-0.73,model risk only
+L03015,DDD,alert,0.673,0.65-0.69,no early score yet
+L03640,DDD,alert,0.673,0.65-0.69,no early score yet
+L02552,CCC,alert,0.673,0.60-0.72,model risk only
+L05504,FFF,alert,0.673,0.65-0.71,no early score yet; sharp activity drop
+L05886,GGG,alert,0.673,0.65-0.71,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02578,CCC,alert,0.672,0.61-0.71,model risk only
+L02270,CCC,alert,0.672,0.65-0.68,missed a due assessment; no early score yet
+L00338,BBB,alert,0.672,0.63-0.75,inactive 15 days; unusually low engagement
+L03381,DDD,alert,0.672,0.65-0.69,no early score yet
+L05248,FFF,alert,0.672,0.66-0.70,no early score yet
+L02088,CCC,alert,0.672,0.62-0.71,model risk only
+L03063,DDD,alert,0.672,0.64-0.69,no early score yet
+L05441,FFF,alert,0.672,0.65-0.70,no early score yet
+L02287,CCC,alert,0.671,0.61-0.71,model risk only
+L02859,DDD,alert,0.671,0.65-0.69,no early score yet; 1 previous attempt(s)
+L05357,FFF,alert,0.671,0.66-0.71,no early score yet
+L04727,FFF,alert,0.671,0.65-0.71,no early score yet; 1 previous attempt(s)
+L05564,FFF,alert,0.671,0.65-0.70,no early score yet
+L00280,BBB,alert,0.67,0.66-0.69,inactive 21 days; unusually low engagement; sharp activity drop
+L02897,DDD,alert,0.67,0.65-0.69,no early score yet
+L00706,BBB,alert,0.67,0.63-0.70,sharp activity drop
+L05269,FFF,alert,0.67,0.66-0.70,no early score yet
+L02903,DDD,alert,0.67,0.65-0.69,no early score yet
+L05389,FFF,alert,0.67,0.66-0.70,no early score yet
+L05040,FFF,alert,0.67,0.66-0.70,no early score yet
+L00270,BBB,alert,0.669,0.65-0.69,inactive 18 days; unusually low engagement; sharp activity drop
+L05636,FFF,alert,0.669,0.65-0.70,no early score yet
+L02803,DDD,alert,0.669,0.65-0.69,no early score yet
+L05082,FFF,alert,0.669,0.65-0.70,no early score yet
+L02407,CCC,alert,0.669,0.65-0.68,missed a due assessment; no early score yet
+L01054,BBB,alert,0.669,0.64-0.70,inactive 15 days; sharp activity drop
+L03034,DDD,alert,0.669,0.65-0.69,no early score yet; 1 previous attempt(s)
+L01617,CCC,alert,0.668,0.61-0.71,model risk only
+L01085,BBB,alert,0.668,0.65-0.70,model risk only
+L02755,CCC,alert,0.668,0.59-0.72,model risk only
+L01142,BBB,alert,0.668,0.65-0.68,model risk only
+L03429,DDD,alert,0.668,0.64-0.70,no early score yet
+L01927,CCC,alert,0.668,0.64-0.69,missed a due assessment; no early score yet
+L00769,BBB,alert,0.667,0.63-0.70,inactive 18 days; unusually low engagement
+L01500,CCC,alert,0.667,0.61-0.71,model risk only
+L00273,BBB,alert,0.667,0.64-0.71,sharp activity drop; 2 previous attempt(s)
+L00393,BBB,alert,0.667,0.62-0.70,inactive 27 days; unusually low engagement; sharp activity drop
+L02042,CCC,alert,0.667,0.63-0.69,missed a due assessment; no early score yet
+L02285,CCC,alert,0.667,0.64-0.69,missed a due assessment; no early score yet; sharp activity drop
+L03128,DDD,alert,0.667,0.64-0.69,no early score yet; sharp activity drop
+L05454,FFF,alert,0.666,0.65-0.69,no early score yet
+L00331,BBB,alert,0.666,0.63-0.69,inactive 25 days; unusually low engagement; sharp activity drop
+L01891,CCC,alert,0.666,0.65-0.69,missed a due assessment; no early score yet
+L03969,EEE,alert,0.666,0.63-0.72,no early score yet; 1 previous attempt(s)
+L01453,CCC,alert,0.666,0.64-0.68,missed a due assessment; no early score yet
+L04593,FFF,alert,0.666,0.65-0.70,no early score yet
+L03181,DDD,alert,0.666,0.64-0.68,no early score yet
+L02513,CCC,alert,0.666,0.61-0.70,model risk only
+L03008,DDD,alert,0.666,0.65-0.69,no early score yet; 2 previous attempt(s)
+L01678,CCC,alert,0.666,0.60-0.73,model risk only
+L03608,DDD,alert,0.665,0.65-0.69,no early score yet; sharp activity drop
+L04843,FFF,alert,0.665,0.64-0.72,sharp activity drop
+L03101,DDD,alert,0.665,0.65-0.69,no early score yet; 1 previous attempt(s)
+L04959,FFF,alert,0.665,0.64-0.71,no early score yet; sharp activity drop
+L03076,DDD,alert,0.664,0.64-0.70,no early score yet; sharp activity drop
+L03329,DDD,alert,0.664,0.65-0.69,no early score yet
+L05784,GGG,alert,0.664,0.64-0.70,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L03746,DDD,alert,0.664,0.64-0.69,no early score yet
+L05069,FFF,alert,0.664,0.65-0.69,no early score yet
+L01475,CCC,alert,0.664,0.64-0.69,missed a due assessment; no early score yet
+L03993,EEE,alert,0.664,0.63-0.71,no early score yet; unusually low engagement
+L02133,CCC,alert,0.664,0.61-0.73,early score 30
+L03010,DDD,alert,0.663,0.64-0.68,no early score yet; sharp activity drop
+L04884,FFF,alert,0.663,0.64-0.71,no early score yet; 1 previous attempt(s)
+L00382,BBB,alert,0.663,0.60-0.71,model risk only
+L02176,CCC,alert,0.663,0.61-0.70,model risk only
+L03410,DDD,alert,0.663,0.65-0.69,no early score yet
+L05180,FFF,alert,0.663,0.63-0.71,no early score yet; sharp activity drop
+L05933,GGG,alert,0.663,0.63-0.70,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L05764,GGG,alert,0.663,0.63-0.70,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L02933,DDD,alert,0.663,0.63-0.69,no early score yet
+L02901,DDD,alert,0.662,0.63-0.69,no early score yet
+L04810,FFF,alert,0.662,0.65-0.70,no early score yet; 1 previous attempt(s)
+L02149,CCC,alert,0.662,0.59-0.70,model risk only
+L02047,CCC,alert,0.662,0.61-0.73,sharp activity drop
+L01101,BBB,alert,0.662,0.65-0.69,model risk only
+L02511,CCC,alert,0.662,0.61-0.71,model risk only
+L01769,CCC,alert,0.661,0.60-0.72,model risk only
+L04471,FFF,alert,0.661,0.62-0.72,no early score yet; sharp activity drop
+L01861,CCC,alert,0.661,0.60-0.72,model risk only
+L04615,FFF,alert,0.661,0.64-0.70,no early score yet
+L03111,DDD,alert,0.661,0.65-0.69,no early score yet; 1 previous attempt(s)
+L02217,CCC,alert,0.661,0.60-0.70,sharp activity drop
+L01894,CCC,alert,0.66,0.63-0.68,missed a due assessment; no early score yet
+L03737,DDD,alert,0.66,0.64-0.69,no early score yet
+L03050,DDD,alert,0.66,0.64-0.69,no early score yet
+L04936,FFF,alert,0.66,0.64-0.70,no early score yet; 1 previous attempt(s)
+L03200,DDD,alert,0.66,0.64-0.69,no early score yet
+L02161,CCC,alert,0.66,0.60-0.72,model risk only
+L03733,DDD,alert,0.66,0.64-0.68,no early score yet; 1 previous attempt(s)
+L05122,FFF,alert,0.66,0.65-0.70,no early score yet
+L04435,FFF,alert,0.659,0.63-0.71,no early score yet
+L01287,CCC,alert,0.659,0.61-0.70,model risk only
+L03121,DDD,alert,0.659,0.63-0.69,no early score yet
+L01375,CCC,alert,0.659,0.60-0.70,model risk only
+L04474,FFF,alert,0.659,0.63-0.69,no early score yet
+L02058,CCC,alert,0.658,0.60-0.71,model risk only
+L03767,DDD,alert,0.658,0.64-0.68,no early score yet
+L02787,DDD,alert,0.658,0.64-0.68,no early score yet
+L02763,CCC,alert,0.658,0.59-0.70,model risk only
+L02942,DDD,alert,0.658,0.64-0.68,no early score yet; 1 previous attempt(s)
+L03734,DDD,alert,0.658,0.64-0.68,no early score yet
+L02973,DDD,alert,0.658,0.65-0.68,no early score yet; 1 previous attempt(s)
+L04434,FFF,alert,0.658,0.65-0.69,no early score yet
+L05521,FFF,alert,0.657,0.64-0.70,no early score yet
+L02645,CCC,alert,0.657,0.59-0.74,model risk only
+L01768,CCC,alert,0.657,0.59-0.70,model risk only
+L02817,DDD,alert,0.657,0.64-0.69,no early score yet
+L01348,CCC,alert,0.657,0.63-0.68,missed a due assessment; no early score yet
+L03089,DDD,alert,0.657,0.63-0.67,no early score yet
+L05174,FFF,alert,0.657,0.64-0.69,no early score yet
+L05043,FFF,alert,0.656,0.63-0.69,no early score yet
+L05445,FFF,alert,0.656,0.64-0.69,no early score yet
+L05879,GGG,alert,0.656,0.62-0.70,inactive 29 days; no early score yet; unusually low engagement; 1 previous attempt(s)
+L04085,EEE,alert,0.656,0.62-0.71,no early score yet; 1 previous attempt(s)
+L02969,DDD,alert,0.655,0.62-0.68,no early score yet
+L02749,CCC,alert,0.655,0.61-0.69,model risk only
+L00354,BBB,alert,0.655,0.63-0.67,inactive 17 days; unusually low engagement; sharp activity drop
+L03141,DDD,alert,0.654,0.63-0.68,no early score yet
+L01492,CCC,alert,0.654,0.60-0.69,model risk only
+L00884,BBB,alert,0.654,0.59-0.70,sharp activity drop
+L05289,FFF,alert,0.654,0.63-0.69,no early score yet
+L02297,CCC,alert,0.654,0.59-0.70,model risk only
+L04821,FFF,alert,0.654,0.64-0.69,no early score yet; 1 previous attempt(s)
+L01764,CCC,alert,0.654,0.59-0.70,model risk only
+L02448,CCC,alert,0.653,0.62-0.67,missed a due assessment; no early score yet
+L02804,DDD,alert,0.653,0.63-0.68,no early score yet
+L02563,CCC,alert,0.653,0.59-0.70,sharp activity drop
+L02076,CCC,alert,0.653,0.60-0.69,model risk only
+L02473,CCC,alert,0.652,0.60-0.69,model risk only
+L01866,CCC,alert,0.652,0.60-0.68,model risk only
+L01234,BBB,alert,0.652,0.61-0.70,1 previous attempt(s)
+L01922,CCC,alert,0.652,0.60-0.70,model risk only
+L03780,DDD,alert,0.652,0.63-0.67,no early score yet
+L02036,CCC,alert,0.652,0.58-0.70,model risk only
+L00250,BBB,alert,0.651,0.63-0.68,1 previous attempt(s)
+L00563,BBB,alert,0.651,0.58-0.69,sharp activity drop
+L02339,CCC,alert,0.651,0.59-0.70,model risk only
+L05342,FFF,alert,0.651,0.63-0.69,no early score yet
+L01560,CCC,alert,0.651,0.58-0.69,model risk only
+L04941,FFF,alert,0.651,0.63-0.69,no early score yet
+L03720,DDD,alert,0.651,0.63-0.68,no early score yet
+L04360,EEE,alert,0.65,0.60-0.69,inactive 21 days; no early score yet; sharp activity drop
+L02887,DDD,alert,0.65,0.63-0.67,no early score yet
+L01495,CCC,alert,0.65,0.61-0.67,missed a due assessment; no early score yet
+L05711,FFF,alert,0.65,0.64-0.70,no early score yet; 1 previous attempt(s)
+L02829,DDD,alert,0.65,0.61-0.67,no early score yet
+L01268,BBB,alert,0.65,0.59-0.71,model risk only
+L04685,FFF,alert,0.65,0.63-0.69,no early score yet
+L01491,CCC,alert,0.65,0.58-0.70,model risk only
+L05162,FFF,alert,0.65,0.64-0.68,no early score yet
+L04432,FFF,alert,0.649,0.62-0.69,no early score yet
+L03247,DDD,alert,0.649,0.62-0.67,no early score yet
+L05429,FFF,alert,0.649,0.63-0.69,no early score yet
+L04757,FFF,alert,0.649,0.63-0.68,no early score yet
+L03310,DDD,alert,0.649,0.63-0.68,no early score yet
+L03148,DDD,alert,0.649,0.63-0.67,no early score yet; 1 previous attempt(s)
+L02791,DDD,alert,0.649,0.63-0.68,no early score yet
+L02390,CCC,alert,0.649,0.60-0.69,model risk only
+L05370,FFF,alert,0.649,0.63-0.69,no early score yet
+L02236,CCC,alert,0.648,0.60-0.69,model risk only
+L01009,BBB,alert,0.648,0.62-0.67,model risk only
+L04498,FFF,alert,0.648,0.63-0.68,no early score yet
+L00976,BBB,alert,0.648,0.61-0.67,inactive 17 days; unusually low engagement; sharp activity drop
+L03880,EEE,alert,0.648,0.61-0.70,no early score yet; 1 previous attempt(s)
+L01169,BBB,alert,0.648,0.63-0.68,missed a due assessment; no early score yet
+L05570,FFF,alert,0.647,0.63-0.69,no early score yet
+L01888,CCC,alert,0.647,0.57-0.70,model risk only
+L05223,FFF,alert,0.647,0.62-0.69,no early score yet; sharp activity drop
+L04489,FFF,alert,0.647,0.62-0.69,no early score yet
+L04198,EEE,alert,0.647,0.60-0.69,no early score yet; unusually low engagement
+L04788,FFF,alert,0.646,0.64-0.68,no early score yet
+L01887,CCC,alert,0.646,0.59-0.69,model risk only
+L03788,DDD,alert,0.646,0.63-0.67,no early score yet
+L05076,FFF,alert,0.646,0.63-0.68,no early score yet; sharp activity drop
+L05694,FFF,alert,0.645,0.63-0.68,no early score yet
+L00954,BBB,alert,0.645,0.63-0.66,model risk only
+L02970,DDD,alert,0.645,0.62-0.66,no early score yet
+L04898,FFF,alert,0.645,0.61-0.71,sharp activity drop
+L03271,DDD,alert,0.645,0.63-0.66,no early score yet
+L02209,CCC,alert,0.645,0.62-0.67,missed a due assessment; no early score yet
+L01814,CCC,alert,0.645,0.59-0.68,model risk only
+L01435,CCC,alert,0.645,0.59-0.69,model risk only
+L05355,FFF,alert,0.645,0.62-0.68,no early score yet
+L05194,FFF,alert,0.644,0.62-0.69,model risk only
+L02977,DDD,alert,0.644,0.62-0.68,no early score yet; sharp activity drop
+L01216,BBB,alert,0.644,0.58-0.73,model risk only
+L04570,FFF,alert,0.644,0.63-0.68,no early score yet
+L04598,FFF,alert,0.644,0.63-0.67,no early score yet
+L05405,FFF,alert,0.644,0.63-0.68,no early score yet
+L05141,FFF,alert,0.644,0.60-0.70,inactive 20 days; sharp activity drop
+L05038,FFF,alert,0.643,0.62-0.67,no early score yet
+L03411,DDD,alert,0.643,0.63-0.66,no early score yet
+L05210,FFF,alert,0.643,0.62-0.70,model risk only
+L05077,FFF,alert,0.643,0.63-0.68,no early score yet
+L00209,BBB,alert,0.643,0.59-0.71,1 previous attempt(s)
+L01091,BBB,alert,0.643,0.62-0.67,model risk only
+L03031,DDD,alert,0.643,0.62-0.67,no early score yet; sharp activity drop; 1 previous attempt(s)
+L04741,FFF,alert,0.643,0.62-0.68,no early score yet; 1 previous attempt(s)
+L05072,FFF,alert,0.643,0.62-0.67,no early score yet; sharp activity drop
+L04551,FFF,alert,0.642,0.62-0.69,no early score yet; 1 previous attempt(s)
+L02142,CCC,alert,0.642,0.58-0.68,model risk only
+L02979,DDD,alert,0.642,0.62-0.66,no early score yet; 1 previous attempt(s)
+L03556,DDD,alert,0.642,0.62-0.66,no early score yet
+L01144,BBB,alert,0.642,0.60-0.67,inactive 17 days; unusually low engagement
+L05152,FFF,alert,0.642,0.62-0.67,no early score yet
+L02940,DDD,alert,0.642,0.62-0.68,no early score yet; 2 previous attempt(s)
+L00507,BBB,alert,0.642,0.62-0.68,1 previous attempt(s)
+L04801,FFF,alert,0.642,0.61-0.70,no early score yet; 1 previous attempt(s)
+L05599,FFF,alert,0.642,0.62-0.68,no early score yet
+L05183,FFF,alert,0.642,0.63-0.67,no early score yet
+L02864,DDD,alert,0.642,0.62-0.66,no early score yet
+L04746,FFF,alert,0.641,0.62-0.68,no early score yet
+L05613,FFF,alert,0.641,0.63-0.67,no early score yet
+L00957,BBB,alert,0.641,0.62-0.66,missed a due assessment; no early score yet
+L04790,FFF,alert,0.641,0.62-0.68,no early score yet
+L02509,CCC,alert,0.641,0.59-0.69,model risk only
+L00830,BBB,alert,0.641,0.62-0.67,model risk only
+L03888,EEE,alert,0.641,0.60-0.69,no early score yet
+L03436,DDD,alert,0.641,0.62-0.67,no early score yet
+L02877,DDD,alert,0.641,0.62-0.66,no early score yet
+L00968,BBB,alert,0.64,0.62-0.66,model risk only
+L02213,CCC,alert,0.64,0.58-0.69,model risk only
+L03477,DDD,alert,0.64,0.62-0.67,no early score yet
+L00401,BBB,alert,0.64,0.62-0.66,missed a due assessment; no early score yet; 1 previous attempt(s)
+L03251,DDD,alert,0.64,0.62-0.68,no early score yet; sharp activity drop
+L03739,DDD,alert,0.64,0.62-0.66,no early score yet; 1 previous attempt(s)
+L01051,BBB,alert,0.64,0.61-0.67,inactive 25 days; sharp activity drop
+L03283,DDD,alert,0.64,0.61-0.67,no early score yet; sharp activity drop
+L05224,FFF,alert,0.639,0.62-0.68,no early score yet
+L05394,FFF,alert,0.639,0.60-0.69,no early score yet; sharp activity drop
+L00850,BBB,alert,0.639,0.60-0.68,unusually low engagement
+L04769,FFF,alert,0.639,0.63-0.67,no early score yet
+L03376,DDD,alert,0.639,0.62-0.67,no early score yet; sharp activity drop
+L05034,FFF,alert,0.639,0.62-0.67,no early score yet
+L05246,FFF,alert,0.638,0.61-0.67,no early score yet
+L02975,DDD,alert,0.638,0.63-0.65,no early score yet
+L00809,BBB,alert,0.638,0.61-0.66,inactive 18 days; sharp activity drop
+L03001,DDD,alert,0.637,0.60-0.66,no early score yet
+L04824,FFF,alert,0.637,0.62-0.66,no early score yet
+L02874,DDD,alert,0.637,0.61-0.67,no early score yet
+L05536,FFF,alert,0.637,0.62-0.68,no early score yet
+L05390,FFF,alert,0.636,0.61-0.68,no early score yet
+L00381,BBB,alert,0.636,0.57-0.70,model risk only
+L05006,FFF,alert,0.636,0.62-0.66,no early score yet
+L05519,FFF,alert,0.636,0.62-0.67,no early score yet
+L03849,EEE,alert,0.636,0.61-0.69,no early score yet; 1 previous attempt(s)
+L05356,FFF,alert,0.636,0.62-0.67,no early score yet
+L03039,DDD,alert,0.636,0.61-0.66,no early score yet; 1 previous attempt(s)
+L00849,BBB,alert,0.636,0.62-0.66,model risk only
+L01497,CCC,alert,0.636,0.58-0.68,model risk only
+L02944,DDD,alert,0.636,0.62-0.67,no early score yet; 2 previous attempt(s)
+L01979,CCC,alert,0.636,0.57-0.68,sharp activity drop
+L03797,DDD,alert,0.636,0.62-0.67,no early score yet; 2 previous attempt(s)
+L00708,BBB,alert,0.635,0.61-0.65,inactive 14 days; unusually low engagement; sharp activity drop
+L03710,DDD,alert,0.635,0.62-0.65,no early score yet
+L04918,FFF,alert,0.635,0.61-0.67,no early score yet
+L04524,FFF,alert,0.635,0.62-0.67,no early score yet
+L00343,BBB,alert,0.634,0.60-0.66,inactive 17 days; unusually low engagement; sharp activity drop
+L02708,CCC,alert,0.634,0.62-0.65,missed a due assessment; no early score yet
+L02923,DDD,alert,0.634,0.61-0.66,no early score yet; 1 previous attempt(s)
+L02799,DDD,alert,0.634,0.60-0.65,no early score yet; 1 previous attempt(s)
+L05612,FFF,alert,0.634,0.62-0.67,no early score yet; 1 previous attempt(s)
+L05707,FFF,alert,0.634,0.61-0.67,no early score yet
+L03427,DDD,alert,0.634,0.61-0.66,no early score yet
+L05649,FFF,alert,0.634,0.60-0.68,no early score yet; sharp activity drop
+L03764,DDD,alert,0.633,0.62-0.66,no early score yet; 1 previous attempt(s)
+L02958,DDD,alert,0.633,0.62-0.67,no early score yet; 1 previous attempt(s)
+L00325,BBB,alert,0.633,0.61-0.65,inactive 24 days; unusually low engagement
+L03487,DDD,alert,0.633,0.61-0.65,no early score yet
+L01513,CCC,alert,0.633,0.57-0.71,early score 30
+L04132,EEE,alert,0.633,0.60-0.67,no early score yet; unusually low engagement
+L04279,EEE,alert,0.633,0.59-0.67,no early score yet; unusually low engagement
+L03405,DDD,alert,0.633,0.62-0.66,no early score yet
+L05705,FFF,alert,0.633,0.61-0.69,no early score yet
+L04683,FFF,alert,0.633,0.61-0.66,no early score yet
+L03166,DDD,alert,0.632,0.61-0.66,no early score yet
+L05739,GGG,alert,0.632,0.61-0.66,inactive 29 days; no early score yet; unusually low engagement
+L00669,BBB,alert,0.632,0.60-0.66,inactive 14 days; unusually low engagement; sharp activity drop
+L03571,DDD,alert,0.632,0.61-0.66,no early score yet; sharp activity drop
+L05678,FFF,alert,0.631,0.62-0.66,no early score yet
+L01135,BBB,alert,0.631,0.61-0.66,model risk only
+L03600,DDD,alert,0.631,0.60-0.67,model risk only
+L00649,BBB,alert,0.631,0.59-0.69,model risk only
+L00275,BBB,alert,0.631,0.61-0.66,inactive 16 days; sharp activity drop
+L00748,BBB,alert,0.631,0.61-0.66,sharp activity drop
+L04616,FFF,alert,0.631,0.61-0.66,no early score yet
+L05178,FFF,alert,0.63,0.60-0.69,no early score yet
+L05421,FFF,alert,0.63,0.61-0.67,no early score yet
+L01478,CCC,alert,0.63,0.60-0.66,missed a due assessment; no early score yet
+L05650,FFF,alert,0.63,0.62-0.67,no early score yet
+L03707,DDD,alert,0.63,0.61-0.64,no early score yet; 1 previous attempt(s)
+L00147,BBB,alert,0.63,0.60-0.65,inactive 19 days; unusually low engagement; sharp activity drop
+L01071,BBB,alert,0.63,0.61-0.66,model risk only
+L03027,DDD,alert,0.63,0.60-0.66,no early score yet
+L05364,FFF,alert,0.63,0.61-0.66,no early score yet
+L04873,FFF,alert,0.629,0.62-0.67,no early score yet
+L01289,CCC,alert,0.629,0.58-0.67,model risk only
+L03049,DDD,alert,0.629,0.59-0.69,no early score yet; 1 previous attempt(s)
+L05075,FFF,alert,0.628,0.62-0.67,no early score yet
+L04733,FFF,alert,0.628,0.61-0.68,no early score yet; 1 previous attempt(s)
+L01804,CCC,alert,0.628,0.57-0.67,model risk only
+L02311,CCC,alert,0.628,0.57-0.67,sharp activity drop
+L04827,FFF,alert,0.628,0.60-0.68,1 previous attempt(s)
+L01636,CCC,alert,0.628,0.56-0.66,model risk only
+L03557,DDD,alert,0.628,0.60-0.66,no early score yet
+L03117,DDD,alert,0.628,0.60-0.65,no early score yet
+L05092,FFF,alert,0.627,0.61-0.67,no early score yet
+L03553,DDD,alert,0.627,0.61-0.65,no early score yet
+L05214,FFF,alert,0.627,0.61-0.66,no early score yet
+L02844,DDD,alert,0.627,0.60-0.65,no early score yet
+L04562,FFF,alert,0.627,0.61-0.66,no early score yet
+L05571,FFF,alert,0.627,0.61-0.67,no early score yet; sharp activity drop
+L05533,FFF,alert,0.627,0.61-0.66,no early score yet
+L05927,GGG,alert,0.627,0.59-0.66,inactive 29 days; no early score yet; unusually low engagement
+L01270,BBB,alert,0.627,0.61-0.66,1 previous attempt(s)
+L02630,CCC,alert,0.626,0.57-0.67,model risk only
+L03082,DDD,alert,0.626,0.61-0.65,no early score yet
+L05574,FFF,alert,0.626,0.62-0.66,no early score yet
+L03392,DDD,alert,0.626,0.61-0.66,no early score yet
+L02779,DDD,alert,0.626,0.61-0.64,no early score yet; 1 previous attempt(s)
+L01612,CCC,alert,0.626,0.58-0.67,model risk only
+L04630,FFF,alert,0.626,0.61-0.65,no early score yet
+L05013,FFF,alert,0.626,0.61-0.65,no early score yet
+L00248,BBB,alert,0.626,0.60-0.66,missed a due assessment; no early score yet; 2 previous attempt(s)
+L04798,FFF,alert,0.625,0.61-0.66,no early score yet
+L01900,CCC,alert,0.625,0.55-0.67,model risk only
+L03470,DDD,alert,0.625,0.60-0.65,no early score yet
+L04483,FFF,alert,0.625,0.60-0.66,no early score yet; 1 previous attempt(s)
+L03822,EEE,alert,0.625,0.57-0.70,no early score yet; unusually low engagement
+L03468,DDD,alert,0.625,0.61-0.65,no early score yet
+L00780,BBB,alert,0.625,0.59-0.66,unusually low engagement
+L05469,FFF,alert,0.625,0.60-0.66,no early score yet
+L05516,FFF,alert,0.625,0.61-0.67,no early score yet
+L03374,DDD,alert,0.624,0.60-0.65,no early score yet
+L02814,DDD,alert,0.624,0.60-0.66,no early score yet
+L03275,DDD,alert,0.624,0.61-0.64,no early score yet
+L04606,FFF,alert,0.624,0.60-0.68,no early score yet; 1 previous attempt(s)
+L01987,CCC,alert,0.624,0.55-0.68,sharp activity drop
+L05239,FFF,alert,0.624,0.60-0.66,no early score yet
+L05493,FFF,alert,0.624,0.60-0.67,no early score yet; sharp activity drop
+L02028,CCC,alert,0.624,0.55-0.69,model risk only
+L03044,DDD,alert,0.624,0.60-0.65,no early score yet
+L05529,FFF,alert,0.624,0.60-0.66,no early score yet
+L02978,DDD,alert,0.623,0.61-0.64,no early score yet
+L04575,FFF,alert,0.623,0.62-0.67,no early score yet; 1 previous attempt(s)
+L05235,FFF,alert,0.623,0.59-0.66,no early score yet
+L03306,DDD,alert,0.623,0.60-0.66,no early score yet
+L01901,CCC,alert,0.623,0.56-0.67,model risk only
+L01336,CCC,alert,0.623,0.56-0.67,model risk only
+L02753,CCC,alert,0.623,0.59-0.64,missed a due assessment; no early score yet
+L03088,DDD,alert,0.623,0.60-0.66,no early score yet; 1 previous attempt(s)
+L03355,DDD,alert,0.623,0.60-0.66,no early score yet; sharp activity drop
+L02469,CCC,alert,0.623,0.55-0.67,model risk only
+L01122,BBB,alert,0.623,0.60-0.65,sharp activity drop
+L04921,FFF,alert,0.623,0.61-0.66,no early score yet
+L03059,DDD,alert,0.623,0.60-0.66,no early score yet
+L00979,BBB,alert,0.623,0.60-0.65,sharp activity drop
+L02406,CCC,alert,0.622,0.56-0.66,model risk only
+L03785,DDD,alert,0.622,0.59-0.66,no early score yet; 1 previous attempt(s)
+L05153,FFF,alert,0.622,0.61-0.65,no early score yet
+L03051,DDD,alert,0.622,0.60-0.64,no early score yet
+L02062,CCC,alert,0.622,0.54-0.68,model risk only
+L02937,DDD,alert,0.621,0.60-0.65,no early score yet; 1 previous attempt(s)
+L03104,DDD,alert,0.621,0.60-0.64,no early score yet; 1 previous attempt(s)
+L05344,FFF,alert,0.621,0.60-0.65,no early score yet
+L00700,BBB,alert,0.621,0.56-0.67,sharp activity drop
+L02878,DDD,alert,0.621,0.60-0.64,no early score yet
+L03393,DDD,alert,0.621,0.60-0.64,no early score yet
+L05029,FFF,alert,0.621,0.59-0.66,no early score yet; sharp activity drop
+L04731,FFF,alert,0.621,0.60-0.66,no early score yet
+L04818,FFF,alert,0.621,0.61-0.66,no early score yet
+L01507,CCC,alert,0.621,0.56-0.68,model risk only
+L00103,BBB,alert,0.621,0.60-0.65,sharp activity drop
+L03457,DDD,alert,0.621,0.60-0.66,no early score yet
+L05190,FFF,alert,0.621,0.61-0.66,no early score yet
+L01000,BBB,alert,0.62,0.61-0.65,model risk only
+L01662,CCC,alert,0.62,0.56-0.67,model risk only
+L05462,FFF,alert,0.62,0.60-0.66,no early score yet; sharp activity drop
+L04774,FFF,alert,0.62,0.60-0.65,no early score yet; 1 previous attempt(s)
+L03782,DDD,alert,0.62,0.60-0.64,no early score yet
+L02316,CCC,alert,0.62,0.55-0.67,model risk only
+L02053,CCC,alert,0.62,0.56-0.68,model risk only
+L05947,GGG,alert,0.62,0.60-0.66,inactive 26 days; no early score yet; unusually low engagement; sharp activity drop; 1 previous attempt(s)
+L03028,DDD,alert,0.62,0.60-0.65,no early score yet
+L02018,CCC,alert,0.62,0.57-0.66,model risk only
+L03406,DDD,alert,0.62,0.59-0.64,no early score yet
+L01802,CCC,alert,0.619,0.56-0.67,model risk only
+L02785,DDD,alert,0.619,0.60-0.64,no early score yet
+L05256,FFF,alert,0.619,0.61-0.65,no early score yet
+L04938,FFF,alert,0.619,0.60-0.65,no early score yet
+L05438,FFF,alert,0.619,0.60-0.66,no early score yet
+L01540,CCC,alert,0.618,0.56-0.68,early score 30
+L01078,BBB,alert,0.618,0.60-0.65,model risk only
+L03705,DDD,alert,0.618,0.60-0.65,no early score yet
+L02222,CCC,alert,0.618,0.54-0.66,model risk only
+L03604,DDD,alert,0.617,0.59-0.64,no early score yet
+L02960,DDD,alert,0.617,0.59-0.64,no early score yet
+L00864,BBB,alert,0.617,0.58-0.65,inactive 24 days; unusually low engagement
+L03525,DDD,alert,0.617,0.60-0.64,no early score yet
+L06404,GGG,alert,0.617,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L06325,GGG,alert,0.617,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L00986,BBB,alert,0.617,0.54-0.70,model risk only
+L04799,FFF,alert,0.617,0.60-0.66,no early score yet; 1 previous attempt(s)
+L03478,DDD,alert,0.617,0.60-0.63,no early score yet
+L01655,CCC,alert,0.617,0.56-0.68,model risk only
+L04448,FFF,alert,0.617,0.60-0.65,no early score yet
+L06467,GGG,alert,0.616,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L06424,GGG,alert,0.616,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L00313,BBB,alert,0.616,0.59-0.65,model risk only
+L05114,FFF,alert,0.616,0.60-0.66,no early score yet
+L06445,GGG,alert,0.616,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L03107,DDD,alert,0.616,0.60-0.64,no early score yet
+L03324,DDD,alert,0.616,0.59-0.65,no early score yet
+L05373,FFF,alert,0.616,0.60-0.65,no early score yet
+L06468,GGG,alert,0.616,0.59-0.65,inactive 29 days; no early score yet; unusually low engagement
+L03695,DDD,alert,0.616,0.60-0.65,no early score yet; 1 previous attempt(s)
+L00148,BBB,alert,0.616,0.56-0.67,1 previous attempt(s)

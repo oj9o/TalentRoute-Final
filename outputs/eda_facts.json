@@ -1,0 +1,40 @@
+{
+  "rows": 16920,
+  "columns": 28,
+  "outcome_counts_by_split": {
+    "train": {
+      "Fail": 3049,
+      "Success": 5840,
+      "Withdrawn": 1523
+    },
+    "validation": {
+      "Fail": 1829,
+      "Success": 3357,
+      "Withdrawn": 1322
+    }
+  },
+  "decision_facts": {
+    "adverse_rate_by_split": {
+      "train": 0.439,
+      "validation": 0.484
+    },
+    "adverse_rate_by_module": {
+      "AAA": 0.178,
+      "BBB": 0.428,
+      "CCC": 0.557,
+      "DDD": 0.534,
+      "EEE": 0.406,
+      "FFF": 0.456,
+      "GGG": 0.385
+    },
+    "low_activity_share": 0.187,
+    "low_activity_adverse": 0.684,
+    "other_activity_adverse": 0.404,
+    "no_score_share": 0.475,
+    "no_score_adverse": 0.561,
+    "with_score_adverse": 0.362,
+    "missed_assessment_share": 0.09,
+    "missed_assessment_adverse": 0.826,
+    "ggg_no_score_share": 0.995
+  }
+}

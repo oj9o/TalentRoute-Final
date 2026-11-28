@@ -1,0 +1,10 @@
+training_variant,training_rows,classifier_candidate,validation_adverse_ap,chosen_by_rule,detector_chosen
+"frozen setup (2013B+2013J, purged)",10412,logistic,0.7619125798481907,True,zscore_rule
+"frozen setup (2013B+2013J, purged)",10412,boosting_small,0.7493687457824849,False,zscore_rule
+"frozen setup (2013B+2013J, purged)",10412,boosting_medium,0.7395842447517855,False,zscore_rule
+2013B only (labels known by 2014B day 28),3835,logistic,0.7235552528420284,True,zscore_rule
+2013B only (labels known by 2014B day 28),3835,boosting_small,0.6813156944891248,False,zscore_rule
+2013B only (labels known by 2014B day 28),3835,boosting_medium,0.6605081621662505,False,zscore_rule
+"no identity purge (2013B+2013J, all rows)",11797,logistic,0.7575469451299772,True,zscore_rule
+"no identity purge (2013B+2013J, all rows)",11797,boosting_small,0.7483349222365028,False,zscore_rule
+"no identity purge (2013B+2013J, all rows)",11797,boosting_medium,0.7428822568624377,False,zscore_rule

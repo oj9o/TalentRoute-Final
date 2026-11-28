@@ -1,0 +1,8 @@
+course,learners,adverse_learners,seat_gained,seat_lost,adverse_reached_classifier,adverse_reached_reconciled,net_adverse_reached
+BBB,1280,553,0,5,245,242,-3
+CCC,1498,835,0,5,556,552,-4
+DDD,1028,550,0,11,275,269,-6
+EEE,605,248,0,0,46,46,0
+FFF,1301,647,0,7,317,312,-5
+GGG,796,318,35,7,13,32,19
+all courses,6508,3151,35,35,1452,1453,1

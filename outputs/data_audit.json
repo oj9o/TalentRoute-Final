@@ -1,0 +1,16 @@
+{
+  "raw_enrolments": 32593,
+  "missing_registration_date": 45,
+  "left_before_cutoff": 5017,
+  "eligible_enrolments": 27515,
+  "withdrawn_without_date_kept": 93,
+  "train_rows_removed_for_identity_overlap": 1385,
+  "removed_rows_adverse_rate": 0.4758,
+  "kept_train_rows_adverse_rate": 0.4391,
+  "rows_per_split": {
+    "train": 10412,
+    "validation": 6508,
+    "test": 9210
+  },
+  "students_shared_by_validation_and_test": 551
+}
